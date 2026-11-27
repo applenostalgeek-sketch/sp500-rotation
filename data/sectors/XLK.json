@@ -2,7 +2,7 @@
   "etf": "XLK",
   "sector_name": "Technologie",
   "sector_color": "#3b82f6",
-  "date": "2026-11-26",
+  "date": "2026-11-27",
   "stocks": [
     {
       "id": "AKAM",
@@ -60,7 +60,7 @@
       "name": "COHR",
       "return_5d": -0.08723,
       "return_20d": -0.17296,
-      "volume_ratio": 0.86,
+      "volume_ratio": 0.87,
       "momentum_phase": "leading",
       "phase_value": 100.0,
       "phase_delta": 0.0,
@@ -128,7 +128,7 @@
       "name": "PANW",
       "return_5d": -0.01545,
       "return_20d": -0.06419,
-      "volume_ratio": 0.81,
+      "volume_ratio": 0.82,
       "momentum_phase": "leading",
       "phase_value": 100.0,
       "phase_delta": 0.0,
@@ -485,7 +485,7 @@
       "name": "AMD",
       "return_5d": -0.17,
       "return_20d": -0.28316,
-      "volume_ratio": 1.09,
+      "volume_ratio": 1.1,
       "momentum_phase": "leading",
       "phase_value": 0.0,
       "phase_delta": -100.0,
@@ -512,7 +512,7 @@
       "sector_relative": "laggard",
       "days_in_phase": 43,
       "previous_phase": "improving",
-      "weight": 4.0
+      "weight": 3.9
     },
     {
       "id": "TER",
@@ -621,7 +621,7 @@
       "name": "MU",
       "return_5d": -0.12918,
       "return_20d": -0.35645,
-      "volume_ratio": 1.42,
+      "volume_ratio": 1.43,
       "momentum_phase": "improving",
       "phase_value": 0.0,
       "phase_delta": -17.3,
@@ -638,7 +638,7 @@
       "name": "ORCL",
       "return_5d": -0.0605,
       "return_20d": -0.25566,
-      "volume_ratio": 0.94,
+      "volume_ratio": 0.95,
       "momentum_phase": "improving",
       "phase_value": 0.0,
       "phase_delta": -40.9,
@@ -648,14 +648,14 @@
       "sector_relative": "laggard",
       "days_in_phase": 22,
       "previous_phase": "lagging",
-      "weight": 8.1
+      "weight": 8.0
     },
     {
       "id": "SMCI",
       "name": "SMCI",
       "return_5d": -0.02223,
       "return_20d": -0.32297,
-      "volume_ratio": 0.87,
+      "volume_ratio": 0.88,
       "momentum_phase": "improving",
       "phase_value": 0.0,
       "phase_delta": 0.0,
@@ -876,7 +876,7 @@
       "name": "CRWD",
       "return_5d": -0.14031,
       "return_20d": -0.19854,
-      "volume_ratio": 1.23,
+      "volume_ratio": 1.24,
       "momentum_phase": "weakening",
       "phase_value": 8.3,
       "phase_delta": -91.7,
@@ -1124,7 +1124,7 @@
       "sector_relative": "laggard",
       "days_in_phase": 25,
       "previous_phase": "leading",
-      "weight": 5.5
+      "weight": 5.4
     },
     {
       "id": "CIEN",
@@ -1216,7 +1216,7 @@
       "name": "DELL",
       "return_5d": -0.04953,
       "return_20d": -0.37528,
-      "volume_ratio": 2.57,
+      "volume_ratio": 2.58,
       "momentum_phase": "lagging",
       "phase_value": 0.0,
       "phase_delta": 0.0,
