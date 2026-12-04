@@ -2,7 +2,7 @@
   "etf": "XLK",
   "sector_name": "Technologie",
   "sector_color": "#3b82f6",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "stocks": [
     {
       "id": "AKAM",
@@ -26,7 +26,7 @@
       "name": "ANET",
       "return_5d": 0.1512,
       "return_20d": 0.26382,
-      "volume_ratio": 1.02,
+      "volume_ratio": 1.12,
       "momentum_phase": "leading",
       "phase_value": 100.0,
       "phase_delta": 54.1,
@@ -43,7 +43,7 @@
       "name": "CSCO",
       "return_5d": 0.12387,
       "return_20d": 0.13936,
-      "volume_ratio": 1.35,
+      "volume_ratio": 1.43,
       "momentum_phase": "leading",
       "phase_value": 100.0,
       "phase_delta": 15.1,
@@ -60,7 +60,7 @@
       "name": "COHR",
       "return_5d": 0.20667,
       "return_20d": 0.59072,
-      "volume_ratio": 0.55,
+      "volume_ratio": 0.58,
       "momentum_phase": "leading",
       "phase_value": 100.0,
       "phase_delta": 0.0,
@@ -94,7 +94,7 @@
       "name": "FFIV",
       "return_5d": 0.21384,
       "return_20d": 0.25714,
-      "volume_ratio": 3.13,
+      "volume_ratio": 3.14,
       "momentum_phase": "leading",
       "phase_value": 100.0,
       "phase_delta": 0.0,
@@ -111,7 +111,7 @@
       "name": "FTNT",
       "return_5d": 0.17995,
       "return_20d": 0.3434,
-      "volume_ratio": 1.93,
+      "volume_ratio": 1.94,
       "momentum_phase": "leading",
       "phase_value": 100.0,
       "phase_delta": 0.0,
@@ -128,7 +128,7 @@
       "name": "IBM",
       "return_5d": 0.10718,
       "return_20d": 0.11921,
-      "volume_ratio": 2.74,
+      "volume_ratio": 2.78,
       "momentum_phase": "leading",
       "phase_value": 100.0,
       "phase_delta": 8.2,
@@ -162,7 +162,7 @@
       "name": "KEYS",
       "return_5d": 0.08714,
       "return_20d": 0.16277,
-      "volume_ratio": 0.69,
+      "volume_ratio": 0.7,
       "momentum_phase": "leading",
       "phase_value": 100.0,
       "phase_delta": 27.8,
@@ -179,7 +179,7 @@
       "name": "KLAC",
       "return_5d": 0.09534,
       "return_20d": 0.19047,
-      "volume_ratio": 0.58,
+      "volume_ratio": 0.59,
       "momentum_phase": "leading",
       "phase_value": 100.0,
       "phase_delta": 14.3,
@@ -247,7 +247,7 @@
       "name": "PANW",
       "return_5d": 0.25943,
       "return_20d": 0.46792,
-      "volume_ratio": 2.14,
+      "volume_ratio": 2.2,
       "momentum_phase": "leading",
       "phase_value": 100.0,
       "phase_delta": 0.0,
@@ -257,7 +257,7 @@
       "sector_relative": "leader",
       "days_in_phase": 7,
       "previous_phase": "lagging",
-      "weight": 7.3
+      "weight": 7.4
     },
     {
       "id": "STX",
@@ -315,7 +315,7 @@
       "name": "AMD",
       "return_5d": 0.1552,
       "return_20d": 0.21273,
-      "volume_ratio": 0.62,
+      "volume_ratio": 0.63,
       "momentum_phase": "leading",
       "phase_value": 88.1,
       "phase_delta": 88.1,
@@ -332,7 +332,7 @@
       "name": "ON",
       "return_5d": 0.08016,
       "return_20d": 0.13553,
-      "volume_ratio": 0.78,
+      "volume_ratio": 0.83,
       "momentum_phase": "leading",
       "phase_value": 82.8,
       "phase_delta": 37.9,
@@ -366,7 +366,7 @@
       "name": "AVGO",
       "return_5d": 0.10162,
       "return_20d": 0.18026,
-      "volume_ratio": 0.48,
+      "volume_ratio": 0.51,
       "momentum_phase": "leading",
       "phase_value": 72.5,
       "phase_delta": 42.4,
@@ -376,14 +376,14 @@
       "sector_relative": "leader",
       "days_in_phase": 23,
       "previous_phase": "improving",
-      "weight": 19.4
+      "weight": 19.5
     },
     {
       "id": "Q",
       "name": "Q",
       "return_5d": 0.0971,
       "return_20d": 0.10667,
-      "volume_ratio": 0.7,
+      "volume_ratio": 0.71,
       "momentum_phase": "leading",
       "phase_value": 52.0,
       "phase_delta": 6.7,
@@ -432,15 +432,15 @@
     {
       "id": "QCOM",
       "name": "QCOM",
-      "return_5d": -0.05712,
-      "return_20d": 0.07834,
+      "return_5d": -0.05188,
+      "return_20d": 0.08433,
       "volume_ratio": 0.58,
       "momentum_phase": "leading",
-      "phase_value": 15.9,
-      "phase_delta": -84.1,
-      "rs_ratio": 98.9,
-      "rs_momentum": 94.3,
-      "rsi": 44.7,
+      "phase_value": 21.0,
+      "phase_delta": -79.0,
+      "rs_ratio": 99.4,
+      "rs_momentum": 94.8,
+      "rsi": 45.4,
       "sector_relative": "laggard",
       "days_in_phase": 19,
       "previous_phase": "lagging",
@@ -485,7 +485,7 @@
       "name": "AAPL",
       "return_5d": -0.0326,
       "return_20d": 0.00855,
-      "volume_ratio": 0.74,
+      "volume_ratio": 0.75,
       "momentum_phase": "leading",
       "phase_value": 0.0,
       "phase_delta": -100.0,
@@ -519,7 +519,7 @@
       "name": "TXN",
       "return_5d": 0.04534,
       "return_20d": 0.05925,
-      "volume_ratio": 0.61,
+      "volume_ratio": 0.62,
       "momentum_phase": "leading",
       "phase_value": 0.0,
       "phase_delta": -3.8,
@@ -553,7 +553,7 @@
       "name": "GLW",
       "return_5d": 0.13847,
       "return_20d": 0.15934,
-      "volume_ratio": 0.69,
+      "volume_ratio": 0.73,
       "momentum_phase": "improving",
       "phase_value": 100.0,
       "phase_delta": 45.7,
@@ -587,7 +587,7 @@
       "name": "HPE",
       "return_5d": 0.12278,
       "return_20d": 0.08718,
-      "volume_ratio": 0.92,
+      "volume_ratio": 0.94,
       "momentum_phase": "improving",
       "phase_value": 100.0,
       "phase_delta": 100.0,
@@ -604,7 +604,7 @@
       "name": "LRCX",
       "return_5d": 0.09646,
       "return_20d": 0.1408,
-      "volume_ratio": 0.76,
+      "volume_ratio": 0.81,
       "momentum_phase": "improving",
       "phase_value": 100.0,
       "phase_delta": 65.8,
@@ -621,7 +621,7 @@
       "name": "MU",
       "return_5d": 0.17644,
       "return_20d": 0.15952,
-      "volume_ratio": 0.88,
+      "volume_ratio": 0.89,
       "momentum_phase": "improving",
       "phase_value": 100.0,
       "phase_delta": 100.0,
@@ -638,7 +638,7 @@
       "name": "SMCI",
       "return_5d": 0.09133,
       "return_20d": -0.04247,
-      "volume_ratio": 0.81,
+      "volume_ratio": 0.82,
       "momentum_phase": "improving",
       "phase_value": 100.0,
       "phase_delta": 100.0,
@@ -672,7 +672,7 @@
       "name": "WDC",
       "return_5d": 0.12896,
       "return_20d": 0.23222,
-      "volume_ratio": 0.59,
+      "volume_ratio": 0.61,
       "momentum_phase": "improving",
       "phase_value": 100.0,
       "phase_delta": 97.5,
@@ -706,7 +706,7 @@
       "name": "NOW",
       "return_5d": -0.05442,
       "return_20d": -0.14273,
-      "volume_ratio": 1.61,
+      "volume_ratio": 1.69,
       "momentum_phase": "improving",
       "phase_value": 45.2,
       "phase_delta": 13.8,
@@ -723,7 +723,7 @@
       "name": "CRWD",
       "return_5d": 0.25055,
       "return_20d": 0.25055,
-      "volume_ratio": 1.7,
+      "volume_ratio": 1.77,
       "momentum_phase": "weakening",
       "phase_value": 100.0,
       "phase_delta": 91.7,
@@ -757,7 +757,7 @@
       "name": "NXPI",
       "return_5d": 0.13283,
       "return_20d": 0.17342,
-      "volume_ratio": 0.93,
+      "volume_ratio": 0.94,
       "momentum_phase": "weakening",
       "phase_value": 73.1,
       "phase_delta": 32.8,
@@ -774,7 +774,7 @@
       "name": "TRMB",
       "return_5d": -0.02313,
       "return_20d": 0.01585,
-      "volume_ratio": 0.82,
+      "volume_ratio": 0.9,
       "momentum_phase": "weakening",
       "phase_value": 70.0,
       "phase_delta": -3.4,
@@ -808,7 +808,7 @@
       "name": "VRSN",
       "return_5d": 0.01996,
       "return_20d": 0.04932,
-      "volume_ratio": 0.74,
+      "volume_ratio": 0.79,
       "momentum_phase": "weakening",
       "phase_value": 21.9,
       "phase_delta": -78.1,
@@ -825,7 +825,7 @@
       "name": "PTC",
       "return_5d": -0.00127,
       "return_20d": 0.01028,
-      "volume_ratio": 0.71,
+      "volume_ratio": 0.75,
       "momentum_phase": "weakening",
       "phase_value": 3.9,
       "phase_delta": -96.1,
@@ -842,7 +842,7 @@
       "name": "ACN",
       "return_5d": 0.0325,
       "return_20d": -0.0583,
-      "volume_ratio": 1.35,
+      "volume_ratio": 1.39,
       "momentum_phase": "weakening",
       "phase_value": 0.0,
       "phase_delta": -54.3,
@@ -859,7 +859,7 @@
       "name": "ADSK",
       "return_5d": -0.05868,
       "return_20d": -0.11911,
-      "volume_ratio": 0.96,
+      "volume_ratio": 1.01,
       "momentum_phase": "weakening",
       "phase_value": 0.0,
       "phase_delta": -69.6,
@@ -978,7 +978,7 @@
       "name": "DDOG",
       "return_5d": 0.1495,
       "return_20d": 0.09124,
-      "volume_ratio": 1.49,
+      "volume_ratio": 1.53,
       "momentum_phase": "lagging",
       "phase_value": 100.0,
       "phase_delta": 100.0,
@@ -995,7 +995,7 @@
       "name": "DELL",
       "return_5d": 0.18684,
       "return_20d": 0.18702,
-      "volume_ratio": 0.67,
+      "volume_ratio": 0.68,
       "momentum_phase": "lagging",
       "phase_value": 100.0,
       "phase_delta": 100.0,
@@ -1012,7 +1012,7 @@
       "name": "LITE",
       "return_5d": 0.19045,
       "return_20d": 0.20196,
-      "volume_ratio": 0.79,
+      "volume_ratio": 0.81,
       "momentum_phase": "lagging",
       "phase_value": 100.0,
       "phase_delta": 100.0,
@@ -1044,8 +1044,8 @@
     {
       "id": "MCHP",
       "name": "MCHP",
-      "return_5d": 0.10709,
-      "return_20d": 0.03914,
+      "return_5d": 0.10717,
+      "return_20d": 0.03922,
       "volume_ratio": 0.79,
       "momentum_phase": "lagging",
       "phase_value": 100.0,
@@ -1057,23 +1057,6 @@
       "days_in_phase": 15,
       "previous_phase": "leading",
       "weight": 2.2
-    },
-    {
-      "id": "SNDK",
-      "name": "SNDK",
-      "return_5d": 0.18463,
-      "return_20d": 0.00314,
-      "volume_ratio": 1.14,
-      "momentum_phase": "lagging",
-      "phase_value": 100.0,
-      "phase_delta": 100.0,
-      "rs_ratio": 102.4,
-      "rs_momentum": 123.4,
-      "rsi": 41.6,
-      "sector_relative": "leader",
-      "days_in_phase": 40,
-      "previous_phase": "leading",
-      "weight": 22.2
     },
     {
       "id": "ZBRA",
@@ -1114,7 +1097,7 @@
       "name": "AMAT",
       "return_5d": 0.06844,
       "return_20d": 0.0794,
-      "volume_ratio": 0.62,
+      "volume_ratio": 0.66,
       "momentum_phase": "lagging",
       "phase_value": 65.7,
       "phase_delta": 36.7,
@@ -1125,6 +1108,23 @@
       "days_in_phase": 30,
       "previous_phase": "leading",
       "weight": 5.5
+    },
+    {
+      "id": "SNDK",
+      "name": "SNDK",
+      "return_5d": -0.14672,
+      "return_20d": -0.39003,
+      "volume_ratio": 1.0,
+      "momentum_phase": "lagging",
+      "phase_value": 50.0,
+      "phase_delta": 0.0,
+      "rs_ratio": 100.0,
+      "rs_momentum": 100.0,
+      "rsi": 27.9,
+      "sector_relative": "laggard",
+      "days_in_phase": 31,
+      "previous_phase": "leading",
+      "weight": 0.0
     },
     {
       "id": "IT",
@@ -1165,7 +1165,7 @@
       "name": "FSLR",
       "return_5d": 0.02304,
       "return_20d": -0.21731,
-      "volume_ratio": 0.62,
+      "volume_ratio": 0.63,
       "momentum_phase": "lagging",
       "phase_value": 0.0,
       "phase_delta": 0.0,
@@ -1199,7 +1199,7 @@
       "name": "INTU",
       "return_5d": 0.0021,
       "return_20d": -0.23202,
-      "volume_ratio": 1.0,
+      "volume_ratio": 1.02,
       "momentum_phase": "lagging",
       "phase_value": 0.0,
       "phase_delta": 0.0,
@@ -1216,7 +1216,7 @@
       "name": "MSFT",
       "return_5d": -0.05223,
       "return_20d": -0.12673,
-      "volume_ratio": 0.71,
+      "volume_ratio": 0.72,
       "momentum_phase": "lagging",
       "phase_value": 0.0,
       "phase_delta": -66.8,
@@ -1233,7 +1233,7 @@
       "name": "NVDA",
       "return_5d": 0.00213,
       "return_20d": -0.16954,
-      "volume_ratio": 0.69,
+      "volume_ratio": 0.7,
       "momentum_phase": "lagging",
       "phase_value": 0.0,
       "phase_delta": -0.8,
@@ -1250,7 +1250,7 @@
       "name": "ORCL",
       "return_5d": 0.00523,
       "return_20d": -0.06487,
-      "volume_ratio": 0.86,
+      "volume_ratio": 0.88,
       "momentum_phase": "lagging",
       "phase_value": 0.0,
       "phase_delta": 0.0,
@@ -1267,7 +1267,7 @@
       "name": "CRM",
       "return_5d": -0.07734,
       "return_20d": -0.17773,
-      "volume_ratio": 2.88,
+      "volume_ratio": 2.91,
       "momentum_phase": "lagging",
       "phase_value": 0.0,
       "phase_delta": -53.1,
@@ -1299,104 +1299,104 @@
   ],
   "correlations": [
     {
-      "source": "STX",
-      "target": "WDC",
-      "correlation": 0.991
+      "source": "KLAC",
+      "target": "LRCX",
+      "correlation": 0.994
+    },
+    {
+      "source": "MU",
+      "target": "SNDK",
+      "correlation": 0.994
+    },
+    {
+      "source": "KEYS",
+      "target": "LRCX",
+      "correlation": 0.993
     },
     {
       "source": "LITE",
       "target": "MRVL",
-      "correlation": 0.988
-    },
-    {
-      "source": "LRCX",
-      "target": "AMAT",
-      "correlation": 0.981
-    },
-    {
-      "source": "MU",
-      "target": "LITE",
-      "correlation": 0.98
-    },
-    {
-      "source": "KLAC",
-      "target": "AMAT",
-      "correlation": 0.979
+      "correlation": 0.992
     },
     {
       "source": "KEYS",
       "target": "KLAC",
-      "correlation": 0.978
-    },
-    {
-      "source": "KEYS",
-      "target": "MRVL",
-      "correlation": 0.977
-    },
-    {
-      "source": "KEYS",
-      "target": "LITE",
-      "correlation": 0.976
-    },
-    {
-      "source": "KLAC",
-      "target": "MRVL",
-      "correlation": 0.975
+      "correlation": 0.99
     },
     {
       "source": "ON",
       "target": "TER",
-      "correlation": 0.975
+      "correlation": 0.99
     },
     {
-      "source": "KEYS",
-      "target": "MU",
-      "correlation": 0.974
-    },
-    {
-      "source": "TXN",
+      "source": "ON",
       "target": "ADI",
-      "correlation": 0.974
+      "correlation": 0.99
     },
     {
-      "source": "KEYS",
-      "target": "AMAT",
-      "correlation": 0.972
-    },
-    {
-      "source": "TER",
-      "target": "AMAT",
-      "correlation": 0.972
-    },
-    {
-      "source": "KLAC",
-      "target": "LRCX",
-      "correlation": 0.971
-    },
-    {
-      "source": "KLAC",
-      "target": "TER",
-      "correlation": 0.971
-    },
-    {
-      "source": "MU",
-      "target": "MRVL",
-      "correlation": 0.971
+      "source": "STX",
+      "target": "WDC",
+      "correlation": 0.988
     },
     {
       "source": "CIEN",
       "target": "LITE",
-      "correlation": 0.971
+      "correlation": 0.987
     },
     {
-      "source": "JBL",
-      "target": "FLEX",
-      "correlation": 0.97
+      "source": "PLTR",
+      "target": "LRCX",
+      "correlation": 0.985
     },
     {
-      "source": "CDNS",
-      "target": "SNPS",
-      "correlation": 0.97
+      "source": "TER",
+      "target": "ADI",
+      "correlation": 0.984
+    },
+    {
+      "source": "CIEN",
+      "target": "MRVL",
+      "correlation": 0.984
+    },
+    {
+      "source": "KLAC",
+      "target": "AMAT",
+      "correlation": 0.983
+    },
+    {
+      "source": "TER",
+      "target": "CIEN",
+      "correlation": 0.982
+    },
+    {
+      "source": "KEYS",
+      "target": "PLTR",
+      "correlation": 0.981
+    },
+    {
+      "source": "GLW",
+      "target": "TER",
+      "correlation": 0.981
+    },
+    {
+      "source": "GLW",
+      "target": "LITE",
+      "correlation": 0.981
+    },
+    {
+      "source": "KEYS",
+      "target": "CIEN",
+      "correlation": 0.98
+    },
+    {
+      "source": "ON",
+      "target": "TXN",
+      "correlation": 0.98
+    },
+    {
+      "source": "ANET",
+      "target": "AMD",
+      "correlation": 0.979
     }
   ]
 }
