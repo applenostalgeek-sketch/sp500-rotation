@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "timestamp": "2026-12-11T11:39:01Z",
+  "date": "2026-12-11",
+  "timestamp": "2026-12-12T11:54:43Z",
   "summary": {
     "buy_count": 0,
     "avoid_count": 2,
@@ -19,26 +19,46 @@
       "sell_signals": [],
       "buy_count": 1,
       "sell_count": 0,
-      "rsi": 45.1,
-      "cmf": -0.056,
-      "dist_ma50_pct": -12.5,
+      "rsi": 56.3,
+      "cmf": -0.038,
+      "dist_ma50_pct": -11.1,
       "rel_ret_60d_pct": -9.6,
-      "price": 154.2,
-      "ma50": 176.31,
+      "price": 156.07,
+      "ma50": 175.48,
       "position": {
         "status": "OPEN",
         "entry_date": "2026-11-16",
         "entry_price": 164.76,
-        "current_price": 154.2,
-        "pnl_pct": -6.4,
-        "days_held": 24,
-        "ma50_price": 176.31,
-        "dist_to_exit_pct": 14.3
+        "current_price": 156.07,
+        "pnl_pct": -5.3,
+        "days_held": 25,
+        "ma50_price": 175.48,
+        "dist_to_exit_pct": 12.4
       }
     },
     {
       "ticker": "XLE",
       "name": "Energie",
+      "score": 2,
+      "action": "NEUTRAL",
+      "buy_signals": [
+        "F1",
+        "F2"
+      ],
+      "sell_signals": [],
+      "buy_count": 2,
+      "sell_count": 0,
+      "rsi": 41.6,
+      "cmf": -0.434,
+      "dist_ma50_pct": -8.6,
+      "rel_ret_60d_pct": -1.0,
+      "price": 58.82,
+      "ma50": 64.37,
+      "position": null
+    },
+    {
+      "ticker": "XLF",
+      "name": "Finance",
       "score": 1,
       "action": "NEUTRAL",
       "buy_signals": [
@@ -47,12 +67,34 @@
       "sell_signals": [],
       "buy_count": 1,
       "sell_count": 0,
-      "rsi": 56.0,
-      "cmf": -0.332,
-      "dist_ma50_pct": -4.1,
-      "rel_ret_60d_pct": 3.5,
-      "price": 61.79,
-      "ma50": 64.45,
+      "rsi": 48.0,
+      "cmf": -0.296,
+      "dist_ma50_pct": -3.3,
+      "rel_ret_60d_pct": 4.8,
+      "price": 54.31,
+      "ma50": 56.19,
+      "position": null
+    },
+    {
+      "ticker": "XLV",
+      "name": "Sante",
+      "score": 1,
+      "action": "NEUTRAL",
+      "buy_signals": [
+        "F1",
+        "G1"
+      ],
+      "sell_signals": [
+        "M3"
+      ],
+      "buy_count": 2,
+      "sell_count": 1,
+      "rsi": 54.3,
+      "cmf": -0.277,
+      "dist_ma50_pct": -0.5,
+      "rel_ret_60d_pct": 14.0,
+      "price": 179.46,
+      "ma50": 180.42,
       "position": null
     },
     {
@@ -66,50 +108,12 @@
       "sell_signals": [],
       "buy_count": 1,
       "sell_count": 0,
-      "rsi": 51.5,
-      "cmf": -0.187,
-      "dist_ma50_pct": -2.7,
-      "rel_ret_60d_pct": 5.7,
-      "price": 49.75,
-      "ma50": 51.15,
-      "position": null
-    },
-    {
-      "ticker": "XLF",
-      "name": "Finance",
-      "score": 0,
-      "action": "NEUTRAL",
-      "buy_signals": [],
-      "sell_signals": [],
-      "buy_count": 0,
-      "sell_count": 0,
-      "rsi": 43.6,
-      "cmf": -0.225,
-      "dist_ma50_pct": -2.7,
-      "rel_ret_60d_pct": 4.6,
-      "price": 54.67,
-      "ma50": 56.17,
-      "position": null
-    },
-    {
-      "ticker": "XLV",
-      "name": "Sante",
-      "score": 0,
-      "action": "NEUTRAL",
-      "buy_signals": [
-        "G1"
-      ],
-      "sell_signals": [
-        "M3"
-      ],
-      "buy_count": 1,
-      "sell_count": 1,
-      "rsi": 54.3,
-      "cmf": -0.216,
-      "dist_ma50_pct": -0.3,
-      "rel_ret_60d_pct": 14.0,
-      "price": 179.64,
-      "ma50": 180.16,
+      "rsi": 57.9,
+      "cmf": -0.241,
+      "dist_ma50_pct": -2.6,
+      "rel_ret_60d_pct": 6.1,
+      "price": 49.86,
+      "ma50": 51.18,
       "position": null
     },
     {
@@ -125,12 +129,12 @@
       ],
       "buy_count": 1,
       "sell_count": 1,
-      "rsi": 46.2,
-      "cmf": -0.067,
-      "dist_ma50_pct": -1.6,
-      "rel_ret_60d_pct": 10.5,
-      "price": 114.36,
-      "ma50": 116.2,
+      "rsi": 58.1,
+      "cmf": -0.098,
+      "dist_ma50_pct": -0.9,
+      "rel_ret_60d_pct": 11.0,
+      "price": 115.27,
+      "ma50": 116.33,
       "position": null
     },
     {
@@ -142,12 +146,12 @@
       "sell_signals": [],
       "buy_count": 0,
       "sell_count": 0,
-      "rsi": 65.1,
-      "cmf": -0.107,
-      "dist_ma50_pct": 1.9,
-      "rel_ret_60d_pct": 3.7,
-      "price": 109.53,
-      "ma50": 107.51,
+      "rsi": 75.9,
+      "cmf": -0.093,
+      "dist_ma50_pct": 3.2,
+      "rel_ret_60d_pct": 6.4,
+      "price": 110.98,
+      "ma50": 107.53,
       "position": null
     },
     {
@@ -163,12 +167,12 @@
       ],
       "buy_count": 1,
       "sell_count": 1,
-      "rsi": 51.5,
-      "cmf": -0.025,
-      "dist_ma50_pct": -2.9,
-      "rel_ret_60d_pct": 3.0,
-      "price": 162.46,
-      "ma50": 167.27,
+      "rsi": 61.1,
+      "cmf": -0.062,
+      "dist_ma50_pct": -2.2,
+      "rel_ret_60d_pct": 4.3,
+      "price": 163.53,
+      "ma50": 167.17,
       "position": null
     },
     {
@@ -180,12 +184,12 @@
       "sell_signals": [],
       "buy_count": 0,
       "sell_count": 0,
-      "rsi": 55.2,
-      "cmf": -0.102,
-      "dist_ma50_pct": 0.9,
-      "rel_ret_60d_pct": 8.6,
-      "price": 43.37,
-      "ma50": 43.0,
+      "rsi": 62.3,
+      "cmf": -0.157,
+      "dist_ma50_pct": 1.2,
+      "rel_ret_60d_pct": 9.6,
+      "price": 43.57,
+      "ma50": 43.06,
       "position": null
     },
     {
@@ -199,12 +203,12 @@
       ],
       "buy_count": 0,
       "sell_count": 1,
-      "rsi": 50.3,
-      "cmf": -0.059,
-      "dist_ma50_pct": 1.3,
-      "rel_ret_60d_pct": 15.1,
-      "price": 89.91,
-      "ma50": 88.74,
+      "rsi": 44.1,
+      "cmf": -0.136,
+      "dist_ma50_pct": 0.4,
+      "rel_ret_60d_pct": 14.9,
+      "price": 89.28,
+      "ma50": 88.92,
       "position": null
     },
     {
@@ -214,16 +218,16 @@
       "action": "AVOID",
       "buy_signals": [],
       "sell_signals": [
-        "M3"
+        "M1"
       ],
       "buy_count": 0,
       "sell_count": 1,
-      "rsi": 48.5,
-      "cmf": -0.012,
-      "dist_ma50_pct": 0.1,
-      "rel_ret_60d_pct": 11.0,
-      "price": 42.88,
-      "ma50": 42.82,
+      "rsi": 41.4,
+      "cmf": -0.087,
+      "dist_ma50_pct": -2.5,
+      "rel_ret_60d_pct": 8.3,
+      "price": 41.81,
+      "ma50": 42.87,
       "position": null
     }
   ]
