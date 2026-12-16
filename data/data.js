@@ -1,15 +1,15 @@
 window.ROTATION_DATA = {
   "metadata": {
-    "date": "2026-12-15",
-    "generated_at": "2026-12-15T16:05:50Z",
+    "date": "2026-12-16",
+    "generated_at": "2026-12-16T09:54:38Z",
     "market_state": "normal",
-    "avg_correlation": 0.15,
+    "avg_correlation": 0.257,
     "total_sectors": 11,
-    "benchmark_return": -0.00453,
+    "benchmark_return": NaN,
     "regime": "mid_cycle",
     "regime_label": "Croissance en tete",
     "regime_confidence": 0.57,
-    "narrative": "Materiaux et Conso. Essentiels et Immobilier passent en Essoufflement, Technologie passe en Rebond. Une configuration classique de phase d'expansion."
+    "narrative": "Materiaux et Conso. Essentiels et Immobilier passent en Essoufflement, Energie passe en Surperformance. Une configuration classique de phase d'expansion."
   },
   "nodes": [
     {
@@ -17,20 +17,20 @@ window.ROTATION_DATA = {
       "name": "Materiaux",
       "color": "#a855f7",
       "weight": 2.5,
-      "daily_return": -0.01049,
-      "return_5d": -0.0617,
-      "return_20d": -0.04435,
-      "residual_return": -0.03316,
-      "volume_ratio": 0.87,
-      "mfi": 44.2,
-      "cmf": -0.248,
-      "trend": 0.009,
+      "daily_return": NaN,
+      "return_5d": 0.0,
+      "return_20d": 0.0,
+      "residual_return": NaN,
+      "volume_ratio": 1.08,
+      "mfi": 50.0,
+      "cmf": 0.0,
+      "trend": -0.0,
       "momentum_phase": "weakening",
-      "phase_value": 39.6,
-      "phase_delta": 0.8,
-      "rs_ratio": 99.4,
-      "rs_momentum": 98.6,
-      "days_in_phase": 5,
+      "phase_value": 50.0,
+      "phase_delta": 11.2,
+      "rs_ratio": 100.0,
+      "rs_momentum": 100.0,
+      "days_in_phase": 4,
       "previous_phase": "leading"
     },
     {
@@ -38,20 +38,20 @@ window.ROTATION_DATA = {
       "name": "Communication",
       "color": "#ec4899",
       "weight": 9.0,
-      "daily_return": 0.00055,
-      "return_5d": -0.02182,
-      "return_20d": 0.03468,
-      "residual_return": 0.00743,
-      "volume_ratio": 0.88,
-      "mfi": 66.8,
-      "cmf": -0.11,
-      "trend": 0.561,
+      "daily_return": NaN,
+      "return_5d": 0.0,
+      "return_20d": 0.0,
+      "residual_return": NaN,
+      "volume_ratio": 0.72,
+      "mfi": 50.0,
+      "cmf": 0.0,
+      "trend": -0.0,
       "momentum_phase": "leading",
-      "phase_value": 79.7,
-      "phase_delta": -11.8,
-      "rs_ratio": 104.9,
-      "rs_momentum": 101.0,
-      "days_in_phase": 24,
+      "phase_value": 50.0,
+      "phase_delta": -41.5,
+      "rs_ratio": 100.0,
+      "rs_momentum": 100.0,
+      "days_in_phase": 23,
       "previous_phase": "lagging"
     },
     {
@@ -59,20 +59,20 @@ window.ROTATION_DATA = {
       "name": "Energie",
       "color": "#ef4444",
       "weight": 3.5,
-      "daily_return": -0.01244,
-      "return_5d": -0.08381,
-      "return_20d": -0.09162,
-      "residual_return": -0.07916,
-      "volume_ratio": 1.17,
-      "mfi": 51.7,
-      "cmf": -0.489,
-      "trend": -0.036,
+      "daily_return": NaN,
+      "return_5d": 0.0,
+      "return_20d": 0.0,
+      "residual_return": NaN,
+      "volume_ratio": 1.51,
+      "mfi": 50.0,
+      "cmf": 0.0,
+      "trend": -0.0,
       "momentum_phase": "leading",
-      "phase_value": 27.8,
-      "phase_delta": -71.2,
-      "rs_ratio": 97.2,
-      "rs_momentum": 98.3,
-      "days_in_phase": 6,
+      "phase_value": 50.0,
+      "phase_delta": -49.0,
+      "rs_ratio": 100.0,
+      "rs_momentum": 100.0,
+      "days_in_phase": 5,
       "previous_phase": "lagging"
     },
     {
@@ -80,20 +80,20 @@ window.ROTATION_DATA = {
       "name": "Finance",
       "color": "#f59e0b",
       "weight": 13.5,
-      "daily_return": -0.01277,
-      "return_5d": -0.05738,
-      "return_20d": -0.07175,
-      "residual_return": -0.03339,
-      "volume_ratio": 1.14,
-      "mfi": 40.2,
-      "cmf": -0.32,
-      "trend": -0.241,
+      "daily_return": NaN,
+      "return_5d": 0.0,
+      "return_20d": 0.0,
+      "residual_return": NaN,
+      "volume_ratio": 1.79,
+      "mfi": 50.0,
+      "cmf": 0.0,
+      "trend": -0.0,
       "momentum_phase": "lagging",
-      "phase_value": 14.2,
-      "phase_delta": -17.4,
-      "rs_ratio": 98.3,
-      "rs_momentum": 94.5,
-      "days_in_phase": 8,
+      "phase_value": 50.0,
+      "phase_delta": 18.4,
+      "rs_ratio": 100.0,
+      "rs_momentum": 100.0,
+      "days_in_phase": 7,
       "previous_phase": "weakening"
     },
     {
@@ -101,20 +101,20 @@ window.ROTATION_DATA = {
       "name": "Industrie",
       "color": "#8b5cf6",
       "weight": 8.5,
-      "daily_return": -0.00635,
-      "return_5d": -0.04425,
-      "return_20d": -0.02203,
-      "residual_return": -0.00515,
-      "volume_ratio": 0.88,
-      "mfi": 49.9,
-      "cmf": -0.072,
-      "trend": 0.084,
+      "daily_return": NaN,
+      "return_5d": 0.0,
+      "return_20d": 0.0,
+      "residual_return": NaN,
+      "volume_ratio": 1.05,
+      "mfi": 50.0,
+      "cmf": 0.0,
+      "trend": -0.0,
       "momentum_phase": "leading",
-      "phase_value": 56.8,
-      "phase_delta": 4.3,
-      "rs_ratio": 101.2,
-      "rs_momentum": 100.1,
-      "days_in_phase": 31,
+      "phase_value": 50.0,
+      "phase_delta": -2.4,
+      "rs_ratio": 100.0,
+      "rs_momentum": 100.0,
+      "days_in_phase": 30,
       "previous_phase": "improving"
     },
     {
@@ -122,20 +122,20 @@ window.ROTATION_DATA = {
       "name": "Technologie",
       "color": "#3b82f6",
       "weight": 31.0,
-      "daily_return": 0.00065,
-      "return_5d": -0.04712,
-      "return_20d": -0.06107,
-      "residual_return": 0.02949,
-      "volume_ratio": 0.72,
-      "mfi": 37.0,
-      "cmf": -0.086,
-      "trend": -0.093,
+      "daily_return": NaN,
+      "return_5d": 0.0,
+      "return_20d": 0.0,
+      "residual_return": NaN,
+      "volume_ratio": 0.77,
+      "mfi": 50.0,
+      "cmf": 0.0,
+      "trend": -0.0,
       "momentum_phase": "improving",
-      "phase_value": 74.4,
-      "phase_delta": 8.9,
-      "rs_ratio": 99.8,
-      "rs_momentum": 105.0,
-      "days_in_phase": 4,
+      "phase_value": 50.0,
+      "phase_delta": -15.5,
+      "rs_ratio": 100.0,
+      "rs_momentum": 100.0,
+      "days_in_phase": 3,
       "previous_phase": "lagging"
     },
     {
@@ -143,20 +143,20 @@ window.ROTATION_DATA = {
       "name": "Conso. Essentiels",
       "color": "#06b6d4",
       "weight": 6.0,
-      "daily_return": -0.00511,
-      "return_5d": -0.03058,
-      "return_20d": -0.03133,
-      "residual_return": -0.02916,
-      "volume_ratio": 0.67,
-      "mfi": 38.4,
-      "cmf": -0.124,
-      "trend": -0.076,
+      "daily_return": NaN,
+      "return_5d": 0.0,
+      "return_20d": 0.0,
+      "residual_return": NaN,
+      "volume_ratio": 0.89,
+      "mfi": 50.0,
+      "cmf": 0.0,
+      "trend": -0.0,
       "momentum_phase": "weakening",
-      "phase_value": 32.6,
-      "phase_delta": -12.6,
-      "rs_ratio": 100.9,
-      "rs_momentum": 95.6,
-      "days_in_phase": 4,
+      "phase_value": 50.0,
+      "phase_delta": 4.8,
+      "rs_ratio": 100.0,
+      "rs_momentum": 100.0,
+      "days_in_phase": 3,
       "previous_phase": "leading"
     },
     {
@@ -164,20 +164,20 @@ window.ROTATION_DATA = {
       "name": "Immobilier",
       "color": "#14b8a6",
       "weight": 2.5,
-      "daily_return": 0.0039,
-      "return_5d": -0.01109,
-      "return_20d": 0.00275,
-      "residual_return": 0.00322,
-      "volume_ratio": 0.93,
-      "mfi": 59.2,
-      "cmf": -0.173,
-      "trend": 0.093,
+      "daily_return": NaN,
+      "return_5d": 0.0,
+      "return_20d": 0.0,
+      "residual_return": NaN,
+      "volume_ratio": 0.83,
+      "mfi": 50.0,
+      "cmf": 0.0,
+      "trend": -0.0,
       "momentum_phase": "weakening",
-      "phase_value": 68.4,
-      "phase_delta": 28.5,
-      "rs_ratio": 103.9,
-      "rs_momentum": 99.8,
-      "days_in_phase": 4,
+      "phase_value": 50.0,
+      "phase_delta": 10.0,
+      "rs_ratio": 100.0,
+      "rs_momentum": 100.0,
+      "days_in_phase": 3,
       "previous_phase": "leading"
     },
     {
@@ -185,20 +185,20 @@ window.ROTATION_DATA = {
       "name": "Services Publics",
       "color": "#eab308",
       "weight": 2.5,
-      "daily_return": 0.00083,
-      "return_5d": -0.03511,
-      "return_20d": -0.02844,
-      "residual_return": -0.02433,
-      "volume_ratio": 1.3,
-      "mfi": 40.2,
-      "cmf": -0.071,
-      "trend": -0.037,
+      "daily_return": NaN,
+      "return_5d": 0.0,
+      "return_20d": 0.0,
+      "residual_return": NaN,
+      "volume_ratio": 1.15,
+      "mfi": 50.0,
+      "cmf": 0.0,
+      "trend": -0.0,
       "momentum_phase": "weakening",
-      "phase_value": 35.9,
-      "phase_delta": -4.6,
-      "rs_ratio": 100.8,
-      "rs_momentum": 96.4,
-      "days_in_phase": 9,
+      "phase_value": 50.0,
+      "phase_delta": 9.4,
+      "rs_ratio": 100.0,
+      "rs_momentum": 100.0,
+      "days_in_phase": 8,
       "previous_phase": "leading"
     },
     {
@@ -206,20 +206,20 @@ window.ROTATION_DATA = {
       "name": "Sante",
       "color": "#22c55e",
       "weight": 11.5,
-      "daily_return": -0.0116,
-      "return_5d": -0.04069,
-      "return_20d": -0.0481,
-      "residual_return": -0.02624,
-      "volume_ratio": 1.0,
-      "mfi": 44.0,
-      "cmf": -0.272,
-      "trend": -0.015,
+      "daily_return": NaN,
+      "return_5d": 0.0,
+      "return_20d": 0.0,
+      "residual_return": NaN,
+      "volume_ratio": 1.15,
+      "mfi": 50.0,
+      "cmf": 0.0,
+      "trend": -0.0,
       "momentum_phase": "weakening",
-      "phase_value": 34.5,
-      "phase_delta": -5.2,
-      "rs_ratio": 100.6,
-      "rs_momentum": 96.3,
-      "days_in_phase": 16,
+      "phase_value": 50.0,
+      "phase_delta": 10.2,
+      "rs_ratio": 100.0,
+      "rs_momentum": 100.0,
+      "days_in_phase": 15,
       "previous_phase": "leading"
     },
     {
@@ -227,56 +227,34 @@ window.ROTATION_DATA = {
       "name": "Conso. Discretionnaire",
       "color": "#f97316",
       "weight": 10.0,
-      "daily_return": -0.00502,
-      "return_5d": -0.01594,
-      "return_20d": -0.01921,
-      "residual_return": 0.02233,
-      "volume_ratio": 0.71,
-      "mfi": 49.1,
-      "cmf": -0.09,
-      "trend": -0.009,
+      "daily_return": NaN,
+      "return_5d": 0.0,
+      "return_20d": 0.0,
+      "residual_return": NaN,
+      "volume_ratio": 0.72,
+      "mfi": 50.0,
+      "cmf": 0.0,
+      "trend": -0.0,
       "momentum_phase": "weakening",
-      "phase_value": 48.8,
-      "phase_delta": 29.6,
-      "rs_ratio": 101.3,
-      "rs_momentum": 98.4,
-      "days_in_phase": 9,
+      "phase_value": 50.0,
+      "phase_delta": 30.8,
+      "rs_ratio": 100.0,
+      "rs_momentum": 100.0,
+      "days_in_phase": 8,
       "previous_phase": "leading"
     }
   ],
   "signals": [
-    {
-      "ticker": "NVDA",
-      "sector": "XLK",
-      "sector_name": "Technologie",
-      "phase": "improving",
-      "previous_phase": "lagging",
-      "days_in_phase": 1,
-      "return_5d": -0.08564,
-      "phase_value": 11.7,
-      "rs_momentum": 103.3
-    },
-    {
-      "ticker": "AMCR",
-      "sector": "XLB",
-      "sector_name": "Materiaux",
-      "phase": "improving",
-      "previous_phase": "weakening",
-      "days_in_phase": 1,
-      "return_5d": -0.05951,
-      "phase_value": 51.1,
-      "rs_momentum": 101.6
-    },
     {
       "ticker": "COF",
       "sector": "XLF",
       "sector_name": "Finance",
       "phase": "improving",
       "previous_phase": "lagging",
-      "days_in_phase": 2,
-      "return_5d": -0.05085,
-      "phase_value": 54.3,
-      "rs_momentum": 103.4
+      "days_in_phase": 1,
+      "return_5d": -0.04558,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "SYF",
@@ -284,10 +262,10 @@ window.ROTATION_DATA = {
       "sector_name": "Finance",
       "phase": "improving",
       "previous_phase": "lagging",
-      "days_in_phase": 2,
-      "return_5d": -0.08962,
-      "phase_value": 20.0,
-      "rs_momentum": 99.2
+      "days_in_phase": 1,
+      "return_5d": -0.0653,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "SNDK",
@@ -295,10 +273,10 @@ window.ROTATION_DATA = {
       "sector_name": "Technologie",
       "phase": "improving",
       "previous_phase": "lagging",
-      "days_in_phase": 3,
-      "return_5d": -0.09452,
-      "phase_value": 100.0,
-      "rs_momentum": 122.9
+      "days_in_phase": 2,
+      "return_5d": -0.03795,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "COIN",
@@ -306,10 +284,10 @@ window.ROTATION_DATA = {
       "sector_name": "Finance",
       "phase": "improving",
       "previous_phase": "lagging",
-      "days_in_phase": 3,
-      "return_5d": -0.15574,
-      "phase_value": 99.8,
-      "rs_momentum": 116.9
+      "days_in_phase": 2,
+      "return_5d": -0.04034,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "DXCM",
@@ -317,10 +295,10 @@ window.ROTATION_DATA = {
       "sector_name": "Sante",
       "phase": "improving",
       "previous_phase": "leading",
-      "days_in_phase": 3,
-      "return_5d": -0.01304,
-      "phase_value": 50.3,
-      "rs_momentum": 100.9
+      "days_in_phase": 2,
+      "return_5d": -0.00653,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "RDDT",
@@ -328,21 +306,10 @@ window.ROTATION_DATA = {
       "sector_name": "Communication",
       "phase": "improving",
       "previous_phase": "lagging",
-      "days_in_phase": 3,
-      "return_5d": -0.02498,
-      "phase_value": 100.0,
-      "rs_momentum": 124.3
-    },
-    {
-      "ticker": "JCI",
-      "sector": "XLI",
-      "sector_name": "Industrie",
-      "phase": "improving",
-      "previous_phase": "lagging",
-      "days_in_phase": 3,
-      "return_5d": -0.04287,
-      "phase_value": 64.2,
-      "rs_momentum": 103.8
+      "days_in_phase": 2,
+      "return_5d": -0.02678,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "AME",
@@ -350,10 +317,21 @@ window.ROTATION_DATA = {
       "sector_name": "Industrie",
       "phase": "improving",
       "previous_phase": "lagging",
-      "days_in_phase": 3,
-      "return_5d": -0.0402,
-      "phase_value": 55.0,
-      "rs_momentum": 101.0
+      "days_in_phase": 2,
+      "return_5d": -0.03374,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
+    },
+    {
+      "ticker": "JCI",
+      "sector": "XLI",
+      "sector_name": "Industrie",
+      "phase": "improving",
+      "previous_phase": "lagging",
+      "days_in_phase": 2,
+      "return_5d": -0.02661,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "MAA",
@@ -361,21 +339,10 @@ window.ROTATION_DATA = {
       "sector_name": "Immobilier",
       "phase": "improving",
       "previous_phase": "lagging",
-      "days_in_phase": 3,
-      "return_5d": 0.01595,
-      "phase_value": 70.3,
-      "rs_momentum": 103.3
-    },
-    {
-      "ticker": "NWSA",
-      "sector": "XLC",
-      "sector_name": "Communication",
-      "phase": "improving",
-      "previous_phase": "lagging",
-      "days_in_phase": 4,
-      "return_5d": -0.03823,
-      "phase_value": 78.0,
-      "rs_momentum": 107.4
+      "days_in_phase": 2,
+      "return_5d": 0.00539,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "GOOGL",
@@ -383,10 +350,21 @@ window.ROTATION_DATA = {
       "sector_name": "Communication",
       "phase": "improving",
       "previous_phase": "lagging",
-      "days_in_phase": 4,
-      "return_5d": -0.05985,
-      "phase_value": 22.2,
-      "rs_momentum": 100.7
+      "days_in_phase": 3,
+      "return_5d": -0.06312,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
+    },
+    {
+      "ticker": "NWSA",
+      "sector": "XLC",
+      "sector_name": "Communication",
+      "phase": "improving",
+      "previous_phase": "lagging",
+      "days_in_phase": 3,
+      "return_5d": -0.04065,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "GEV",
@@ -394,10 +372,10 @@ window.ROTATION_DATA = {
       "sector_name": "Industrie",
       "phase": "improving",
       "previous_phase": "lagging",
-      "days_in_phase": 4,
-      "return_5d": -0.02425,
-      "phase_value": 83.4,
-      "rs_momentum": 107.6
+      "days_in_phase": 3,
+      "return_5d": -0.04864,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "TT",
@@ -405,10 +383,10 @@ window.ROTATION_DATA = {
       "sector_name": "Industrie",
       "phase": "improving",
       "previous_phase": "lagging",
-      "days_in_phase": 4,
-      "return_5d": -0.0491,
-      "phase_value": 58.6,
-      "rs_momentum": 102.8
+      "days_in_phase": 3,
+      "return_5d": -0.03046,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "PM",
@@ -416,10 +394,10 @@ window.ROTATION_DATA = {
       "sector_name": "Conso. Essentiels",
       "phase": "improving",
       "previous_phase": "lagging",
-      "days_in_phase": 4,
-      "return_5d": -0.0195,
-      "phase_value": 97.0,
-      "rs_momentum": 107.7
+      "days_in_phase": 3,
+      "return_5d": -0.03515,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "FIS",
@@ -427,10 +405,10 @@ window.ROTATION_DATA = {
       "sector_name": "Finance",
       "phase": "improving",
       "previous_phase": "lagging",
-      "days_in_phase": 5,
-      "return_5d": -0.05451,
-      "phase_value": 100.0,
-      "rs_momentum": 115.4
+      "days_in_phase": 4,
+      "return_5d": -0.06906,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "HIG",
@@ -438,10 +416,10 @@ window.ROTATION_DATA = {
       "sector_name": "Finance",
       "phase": "improving",
       "previous_phase": "leading",
-      "days_in_phase": 5,
-      "return_5d": -0.0758,
-      "phase_value": 22.0,
-      "rs_momentum": 97.3
+      "days_in_phase": 4,
+      "return_5d": -0.07426,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "UNH",
@@ -449,10 +427,10 @@ window.ROTATION_DATA = {
       "sector_name": "Sante",
       "phase": "improving",
       "previous_phase": "lagging",
-      "days_in_phase": 5,
-      "return_5d": -0.0625,
-      "phase_value": 50.2,
-      "rs_momentum": 100.5
+      "days_in_phase": 4,
+      "return_5d": -0.06018,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "DVN",
@@ -460,10 +438,10 @@ window.ROTATION_DATA = {
       "sector_name": "Energie",
       "phase": "improving",
       "previous_phase": "lagging",
-      "days_in_phase": 5,
-      "return_5d": -0.07894,
-      "phase_value": 71.2,
-      "rs_momentum": 104.0
+      "days_in_phase": 4,
+      "return_5d": -0.06639,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "AEP",
@@ -471,10 +449,10 @@ window.ROTATION_DATA = {
       "sector_name": "Services Publics",
       "phase": "improving",
       "previous_phase": "lagging",
-      "days_in_phase": 5,
-      "return_5d": -0.04504,
-      "phase_value": 48.0,
-      "rs_momentum": 100.4
+      "days_in_phase": 4,
+      "return_5d": -0.02679,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "IRM",
@@ -482,10 +460,54 @@ window.ROTATION_DATA = {
       "sector_name": "Immobilier",
       "phase": "improving",
       "previous_phase": "lagging",
+      "days_in_phase": 4,
+      "return_5d": -0.03109,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
+    },
+    {
+      "ticker": "RMD",
+      "sector": "XLV",
+      "sector_name": "Sante",
+      "phase": "improving",
+      "previous_phase": "weakening",
       "days_in_phase": 5,
-      "return_5d": -0.01996,
-      "phase_value": 48.2,
-      "rs_momentum": 101.0
+      "return_5d": 0.00113,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
+    },
+    {
+      "ticker": "VEEV",
+      "sector": "XLV",
+      "sector_name": "Sante",
+      "phase": "improving",
+      "previous_phase": "lagging",
+      "days_in_phase": 5,
+      "return_5d": -0.05127,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
+    },
+    {
+      "ticker": "GOOG",
+      "sector": "XLC",
+      "sector_name": "Communication",
+      "phase": "improving",
+      "previous_phase": "lagging",
+      "days_in_phase": 5,
+      "return_5d": -0.06077,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
+    },
+    {
+      "ticker": "ESS",
+      "sector": "XLRE",
+      "sector_name": "Immobilier",
+      "phase": "improving",
+      "previous_phase": "leading",
+      "days_in_phase": 5,
+      "return_5d": -0.00193,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "VYLR",
@@ -494,108 +516,9 @@ window.ROTATION_DATA = {
       "phase": "leading",
       "previous_phase": null,
       "days_in_phase": 0,
-      "return_5d": -0.03883,
-      "phase_value": 78.4,
-      "rs_momentum": 104.8
-    },
-    {
-      "ticker": "MU",
-      "sector": "XLK",
-      "sector_name": "Technologie",
-      "phase": "leading",
-      "previous_phase": "improving",
-      "days_in_phase": 1,
-      "return_5d": 0.04067,
-      "phase_value": 100.0,
-      "rs_momentum": 122.0
-    },
-    {
-      "ticker": "SNPS",
-      "sector": "XLK",
-      "sector_name": "Technologie",
-      "phase": "leading",
-      "previous_phase": "lagging",
-      "days_in_phase": 1,
-      "return_5d": -0.03212,
-      "phase_value": 100.0,
-      "rs_momentum": 103.8
-    },
-    {
-      "ticker": "AXP",
-      "sector": "XLF",
-      "sector_name": "Finance",
-      "phase": "leading",
-      "previous_phase": "lagging",
-      "days_in_phase": 1,
-      "return_5d": -0.05677,
-      "phase_value": 64.7,
-      "rs_momentum": 102.7
-    },
-    {
-      "ticker": "HSIC",
-      "sector": "XLV",
-      "sector_name": "Sante",
-      "phase": "leading",
-      "previous_phase": "improving",
-      "days_in_phase": 1,
-      "return_5d": -0.02263,
-      "phase_value": 81.8,
-      "rs_momentum": 104.7
-    },
-    {
-      "ticker": "CCL",
-      "sector": "XLY",
-      "sector_name": "Conso. Discretionnaire",
-      "phase": "leading",
-      "previous_phase": "lagging",
-      "days_in_phase": 1,
-      "return_5d": -0.04866,
-      "phase_value": 61.9,
-      "rs_momentum": 101.0
-    },
-    {
-      "ticker": "FOXA",
-      "sector": "XLC",
-      "sector_name": "Communication",
-      "phase": "leading",
-      "previous_phase": "lagging",
-      "days_in_phase": 1,
-      "return_5d": -0.01309,
-      "phase_value": 72.5,
-      "rs_momentum": 101.8
-    },
-    {
-      "ticker": "FOX",
-      "sector": "XLC",
-      "sector_name": "Communication",
-      "phase": "leading",
-      "previous_phase": "lagging",
-      "days_in_phase": 1,
-      "return_5d": -0.0146,
-      "phase_value": 70.7,
-      "rs_momentum": 101.4
-    },
-    {
-      "ticker": "TDG",
-      "sector": "XLI",
-      "sector_name": "Industrie",
-      "phase": "leading",
-      "previous_phase": "lagging",
-      "days_in_phase": 1,
-      "return_5d": -0.01492,
-      "phase_value": 100.0,
-      "rs_momentum": 104.0
-    },
-    {
-      "ticker": "SBAC",
-      "sector": "XLRE",
-      "sector_name": "Immobilier",
-      "phase": "leading",
-      "previous_phase": "lagging",
-      "days_in_phase": 1,
-      "return_5d": -0.02443,
-      "phase_value": 74.9,
-      "rs_momentum": 103.0
+      "return_5d": -0.02548,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "IBKR",
@@ -603,10 +526,10 @@ window.ROTATION_DATA = {
       "sector_name": "Finance",
       "phase": "leading",
       "previous_phase": "improving",
-      "days_in_phase": 2,
-      "return_5d": -0.03662,
-      "phase_value": 100.0,
-      "rs_momentum": 109.5
+      "days_in_phase": 1,
+      "return_5d": -0.00013,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "ICE",
@@ -614,10 +537,10 @@ window.ROTATION_DATA = {
       "sector_name": "Finance",
       "phase": "leading",
       "previous_phase": "weakening",
-      "days_in_phase": 2,
-      "return_5d": -0.0478,
-      "phase_value": 75.8,
-      "rs_momentum": 100.6
+      "days_in_phase": 1,
+      "return_5d": -0.02027,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "MSCI",
@@ -625,10 +548,10 @@ window.ROTATION_DATA = {
       "sector_name": "Finance",
       "phase": "leading",
       "previous_phase": "weakening",
-      "days_in_phase": 2,
-      "return_5d": -0.0548,
-      "phase_value": 61.7,
-      "rs_momentum": 99.5
+      "days_in_phase": 1,
+      "return_5d": -0.04932,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "MRK",
@@ -636,21 +559,10 @@ window.ROTATION_DATA = {
       "sector_name": "Sante",
       "phase": "leading",
       "previous_phase": "improving",
-      "days_in_phase": 2,
-      "return_5d": -0.04566,
-      "phase_value": 64.3,
-      "rs_momentum": 103.1
-    },
-    {
-      "ticker": "HAS",
-      "sector": "XLY",
-      "sector_name": "Conso. Discretionnaire",
-      "phase": "leading",
-      "previous_phase": "lagging",
-      "days_in_phase": 2,
-      "return_5d": -0.01822,
-      "phase_value": 97.0,
-      "rs_momentum": 104.1
+      "days_in_phase": 1,
+      "return_5d": -0.03379,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "BKNG",
@@ -658,10 +570,21 @@ window.ROTATION_DATA = {
       "sector_name": "Conso. Discretionnaire",
       "phase": "leading",
       "previous_phase": "improving",
-      "days_in_phase": 2,
-      "return_5d": -0.04942,
-      "phase_value": 60.7,
-      "rs_momentum": 101.5
+      "days_in_phase": 1,
+      "return_5d": 0.00331,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
+    },
+    {
+      "ticker": "HAS",
+      "sector": "XLY",
+      "sector_name": "Conso. Discretionnaire",
+      "phase": "leading",
+      "previous_phase": "lagging",
+      "days_in_phase": 1,
+      "return_5d": 0.00555,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "GD",
@@ -669,10 +592,10 @@ window.ROTATION_DATA = {
       "sector_name": "Industrie",
       "phase": "leading",
       "previous_phase": "weakening",
-      "days_in_phase": 2,
-      "return_5d": -0.02831,
-      "phase_value": 80.6,
-      "rs_momentum": 102.5
+      "days_in_phase": 1,
+      "return_5d": -0.01074,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "AWK",
@@ -680,10 +603,10 @@ window.ROTATION_DATA = {
       "sector_name": "Services Publics",
       "phase": "leading",
       "previous_phase": "weakening",
-      "days_in_phase": 2,
-      "return_5d": -0.00671,
-      "phase_value": 82.8,
-      "rs_momentum": 102.0
+      "days_in_phase": 1,
+      "return_5d": 0.00432,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "IT",
@@ -691,32 +614,10 @@ window.ROTATION_DATA = {
       "sector_name": "Technologie",
       "phase": "leading",
       "previous_phase": "lagging",
-      "days_in_phase": 3,
-      "return_5d": -0.07933,
-      "phase_value": 48.1,
-      "rs_momentum": 101.8
-    },
-    {
-      "ticker": "SPGI",
-      "sector": "XLF",
-      "sector_name": "Finance",
-      "phase": "leading",
-      "previous_phase": "weakening",
-      "days_in_phase": 3,
-      "return_5d": -0.07076,
-      "phase_value": 64.9,
-      "rs_momentum": 101.4
-    },
-    {
-      "ticker": "MRSH",
-      "sector": "XLF",
-      "sector_name": "Finance",
-      "phase": "leading",
-      "previous_phase": "weakening",
-      "days_in_phase": 3,
-      "return_5d": -0.03664,
-      "phase_value": 63.0,
-      "rs_momentum": 100.1
+      "days_in_phase": 2,
+      "return_5d": -0.07925,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "BRO",
@@ -724,9 +625,20 @@ window.ROTATION_DATA = {
       "sector_name": "Finance",
       "phase": "leading",
       "previous_phase": "weakening",
-      "days_in_phase": 3,
-      "return_5d": -0.03884,
-      "phase_value": 58.4,
+      "days_in_phase": 2,
+      "return_5d": -0.04684,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
+    },
+    {
+      "ticker": "MRSH",
+      "sector": "XLF",
+      "sector_name": "Finance",
+      "phase": "leading",
+      "previous_phase": "weakening",
+      "days_in_phase": 2,
+      "return_5d": -0.03528,
+      "phase_value": 50.0,
       "rs_momentum": 100.0
     },
     {
@@ -735,10 +647,21 @@ window.ROTATION_DATA = {
       "sector_name": "Finance",
       "phase": "leading",
       "previous_phase": "lagging",
-      "days_in_phase": 3,
-      "return_5d": -0.07866,
-      "phase_value": 54.7,
-      "rs_momentum": 100.5
+      "days_in_phase": 2,
+      "return_5d": -0.0704,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
+    },
+    {
+      "ticker": "SPGI",
+      "sector": "XLF",
+      "sector_name": "Finance",
+      "phase": "leading",
+      "previous_phase": "weakening",
+      "days_in_phase": 2,
+      "return_5d": -0.06676,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "ZTS",
@@ -746,21 +669,10 @@ window.ROTATION_DATA = {
       "sector_name": "Sante",
       "phase": "leading",
       "previous_phase": "lagging",
-      "days_in_phase": 3,
-      "return_5d": -0.05475,
-      "phase_value": 41.3,
-      "rs_momentum": 98.3
-    },
-    {
-      "ticker": "META",
-      "sector": "XLC",
-      "sector_name": "Communication",
-      "phase": "leading",
-      "previous_phase": "improving",
-      "days_in_phase": 3,
-      "return_5d": 0.02806,
-      "phase_value": 100.0,
-      "rs_momentum": 107.5
+      "days_in_phase": 2,
+      "return_5d": -0.04311,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "LYV",
@@ -768,10 +680,21 @@ window.ROTATION_DATA = {
       "sector_name": "Communication",
       "phase": "leading",
       "previous_phase": "weakening",
-      "days_in_phase": 3,
-      "return_5d": 0.00227,
-      "phase_value": 81.0,
-      "rs_momentum": 103.6
+      "days_in_phase": 2,
+      "return_5d": 0.0066,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
+    },
+    {
+      "ticker": "META",
+      "sector": "XLC",
+      "sector_name": "Communication",
+      "phase": "leading",
+      "previous_phase": "improving",
+      "days_in_phase": 2,
+      "return_5d": -0.00148,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "LDOS",
@@ -779,10 +702,10 @@ window.ROTATION_DATA = {
       "sector_name": "Industrie",
       "phase": "leading",
       "previous_phase": "lagging",
-      "days_in_phase": 3,
-      "return_5d": -0.02479,
-      "phase_value": 100.0,
-      "rs_momentum": 109.6
+      "days_in_phase": 2,
+      "return_5d": -0.01588,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "RTX",
@@ -790,10 +713,10 @@ window.ROTATION_DATA = {
       "sector_name": "Industrie",
       "phase": "leading",
       "previous_phase": "weakening",
-      "days_in_phase": 3,
-      "return_5d": -0.00749,
-      "phase_value": 91.3,
-      "rs_momentum": 103.9
+      "days_in_phase": 2,
+      "return_5d": 0.00756,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "XYL",
@@ -801,10 +724,10 @@ window.ROTATION_DATA = {
       "sector_name": "Industrie",
       "phase": "leading",
       "previous_phase": "lagging",
-      "days_in_phase": 3,
-      "return_5d": -0.06564,
-      "phase_value": 40.1,
-      "rs_momentum": 99.7
+      "days_in_phase": 2,
+      "return_5d": -0.04485,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "VST",
@@ -812,10 +735,10 @@ window.ROTATION_DATA = {
       "sector_name": "Services Publics",
       "phase": "leading",
       "previous_phase": "lagging",
-      "days_in_phase": 3,
-      "return_5d": -0.04437,
-      "phase_value": 100.0,
-      "rs_momentum": 113.2
+      "days_in_phase": 2,
+      "return_5d": -0.02633,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "AMT",
@@ -823,10 +746,10 @@ window.ROTATION_DATA = {
       "sector_name": "Immobilier",
       "phase": "leading",
       "previous_phase": "lagging",
-      "days_in_phase": 3,
-      "return_5d": -0.001,
-      "phase_value": 76.3,
-      "rs_momentum": 102.7
+      "days_in_phase": 2,
+      "return_5d": 0.01472,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "NTAP",
@@ -834,10 +757,10 @@ window.ROTATION_DATA = {
       "sector_name": "Technologie",
       "phase": "leading",
       "previous_phase": "lagging",
-      "days_in_phase": 4,
-      "return_5d": -0.07344,
-      "phase_value": 82.9,
-      "rs_momentum": 104.4
+      "days_in_phase": 3,
+      "return_5d": -0.06445,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "TRMB",
@@ -845,10 +768,10 @@ window.ROTATION_DATA = {
       "sector_name": "Technologie",
       "phase": "leading",
       "previous_phase": "weakening",
-      "days_in_phase": 4,
-      "return_5d": -0.03489,
-      "phase_value": 68.9,
-      "rs_momentum": 102.7
+      "days_in_phase": 3,
+      "return_5d": -0.02666,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "EXPE",
@@ -856,10 +779,10 @@ window.ROTATION_DATA = {
       "sector_name": "Conso. Discretionnaire",
       "phase": "leading",
       "previous_phase": "lagging",
-      "days_in_phase": 4,
-      "return_5d": -0.10377,
-      "phase_value": 66.5,
-      "rs_momentum": 106.8
+      "days_in_phase": 3,
+      "return_5d": -0.04377,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "GPC",
@@ -867,10 +790,10 @@ window.ROTATION_DATA = {
       "sector_name": "Conso. Discretionnaire",
       "phase": "leading",
       "previous_phase": "improving",
-      "days_in_phase": 4,
-      "return_5d": -0.07305,
-      "phase_value": 46.0,
-      "rs_momentum": 100.5
+      "days_in_phase": 3,
+      "return_5d": -0.04862,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "ULTA",
@@ -878,10 +801,10 @@ window.ROTATION_DATA = {
       "sector_name": "Conso. Discretionnaire",
       "phase": "leading",
       "previous_phase": "lagging",
-      "days_in_phase": 4,
-      "return_5d": -0.06548,
-      "phase_value": 24.5,
-      "rs_momentum": 96.8
+      "days_in_phase": 3,
+      "return_5d": -0.04666,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "LMT",
@@ -889,10 +812,10 @@ window.ROTATION_DATA = {
       "sector_name": "Industrie",
       "phase": "leading",
       "previous_phase": "lagging",
-      "days_in_phase": 4,
-      "return_5d": -0.03209,
-      "phase_value": 86.8,
-      "rs_momentum": 104.6
+      "days_in_phase": 3,
+      "return_5d": -0.02038,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "NDAQ",
@@ -900,10 +823,10 @@ window.ROTATION_DATA = {
       "sector_name": "Finance",
       "phase": "leading",
       "previous_phase": "weakening",
-      "days_in_phase": 5,
-      "return_5d": -0.05588,
-      "phase_value": 100.0,
-      "rs_momentum": 104.7
+      "days_in_phase": 4,
+      "return_5d": -0.05732,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "LII",
@@ -911,10 +834,10 @@ window.ROTATION_DATA = {
       "sector_name": "Industrie",
       "phase": "leading",
       "previous_phase": "lagging",
-      "days_in_phase": 5,
-      "return_5d": -0.03539,
-      "phase_value": 100.0,
-      "rs_momentum": 108.3
+      "days_in_phase": 4,
+      "return_5d": -0.01791,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "NOC",
@@ -922,10 +845,10 @@ window.ROTATION_DATA = {
       "sector_name": "Industrie",
       "phase": "leading",
       "previous_phase": "weakening",
-      "days_in_phase": 5,
-      "return_5d": -0.00087,
-      "phase_value": 87.8,
-      "rs_momentum": 103.2
+      "days_in_phase": 4,
+      "return_5d": 0.00112,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "URI",
@@ -933,10 +856,10 @@ window.ROTATION_DATA = {
       "sector_name": "Industrie",
       "phase": "leading",
       "previous_phase": "lagging",
-      "days_in_phase": 5,
-      "return_5d": -0.11998,
-      "phase_value": 33.8,
-      "rs_momentum": 98.9
+      "days_in_phase": 4,
+      "return_5d": -0.08877,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "MO",
@@ -944,10 +867,10 @@ window.ROTATION_DATA = {
       "sector_name": "Conso. Essentiels",
       "phase": "leading",
       "previous_phase": "lagging",
-      "days_in_phase": 5,
-      "return_5d": -0.03793,
-      "phase_value": 62.2,
-      "rs_momentum": 101.1
+      "days_in_phase": 4,
+      "return_5d": -0.03863,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "CNP",
@@ -955,10 +878,10 @@ window.ROTATION_DATA = {
       "sector_name": "Services Publics",
       "phase": "leading",
       "previous_phase": "lagging",
-      "days_in_phase": 5,
-      "return_5d": -0.05524,
-      "phase_value": 70.8,
-      "rs_momentum": 103.9
+      "days_in_phase": 4,
+      "return_5d": -0.03841,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "SO",
@@ -966,10 +889,10 @@ window.ROTATION_DATA = {
       "sector_name": "Services Publics",
       "phase": "leading",
       "previous_phase": "weakening",
-      "days_in_phase": 5,
-      "return_5d": -0.02687,
-      "phase_value": 52.9,
-      "rs_momentum": 100.1
+      "days_in_phase": 4,
+      "return_5d": -0.03053,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     },
     {
       "ticker": "HST",
@@ -977,10 +900,98 @@ window.ROTATION_DATA = {
       "sector_name": "Immobilier",
       "phase": "leading",
       "previous_phase": "lagging",
+      "days_in_phase": 4,
+      "return_5d": -0.05991,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
+    },
+    {
+      "ticker": "CRWD",
+      "sector": "XLK",
+      "sector_name": "Technologie",
+      "phase": "leading",
+      "previous_phase": "weakening",
       "days_in_phase": 5,
-      "return_5d": -0.05963,
-      "phase_value": 8.4,
-      "rs_momentum": 95.9
+      "return_5d": -0.1162,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
+    },
+    {
+      "ticker": "ZBRA",
+      "sector": "XLK",
+      "sector_name": "Technologie",
+      "phase": "leading",
+      "previous_phase": "lagging",
+      "days_in_phase": 5,
+      "return_5d": -0.0666,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
+    },
+    {
+      "ticker": "MA",
+      "sector": "XLF",
+      "sector_name": "Finance",
+      "phase": "leading",
+      "previous_phase": "weakening",
+      "days_in_phase": 5,
+      "return_5d": -0.03067,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
+    },
+    {
+      "ticker": "V",
+      "sector": "XLF",
+      "sector_name": "Finance",
+      "phase": "leading",
+      "previous_phase": "lagging",
+      "days_in_phase": 5,
+      "return_5d": -0.02007,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
+    },
+    {
+      "ticker": "DHR",
+      "sector": "XLV",
+      "sector_name": "Sante",
+      "phase": "leading",
+      "previous_phase": "lagging",
+      "days_in_phase": 5,
+      "return_5d": -0.05106,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
+    },
+    {
+      "ticker": "IQV",
+      "sector": "XLV",
+      "sector_name": "Sante",
+      "phase": "leading",
+      "previous_phase": "lagging",
+      "days_in_phase": 5,
+      "return_5d": -0.03559,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
+    },
+    {
+      "ticker": "TMO",
+      "sector": "XLV",
+      "sector_name": "Sante",
+      "phase": "leading",
+      "previous_phase": "lagging",
+      "days_in_phase": 5,
+      "return_5d": -0.05848,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
+    },
+    {
+      "ticker": "DASH",
+      "sector": "XLY",
+      "sector_name": "Conso. Discretionnaire",
+      "phase": "leading",
+      "previous_phase": "improving",
+      "days_in_phase": 5,
+      "return_5d": -0.00942,
+      "phase_value": 50.0,
+      "rs_momentum": 100.0
     }
   ],
   "signals_history": [
