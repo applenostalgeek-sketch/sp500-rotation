@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-16",
-  "timestamp": "2026-12-17T02:37:22Z",
+  "date": "2026-12-17",
+  "timestamp": "2026-12-18T01:36:19Z",
   "summary": {
     "buy_count": 0,
-    "avoid_count": 3,
-    "neutral_count": 8,
+    "avoid_count": 0,
+    "neutral_count": 11,
     "open_positions": 1
   },
   "sectors": [
@@ -14,69 +14,27 @@
       "score": 1,
       "action": "NEUTRAL",
       "buy_signals": [
-        "R1",
         "G1"
-      ],
-      "sell_signals": [
-        "M1"
-      ],
-      "buy_count": 2,
-      "sell_count": 1,
-      "rsi": 50.8,
-      "cmf": -0.063,
-      "dist_ma50_pct": -9.3,
-      "rel_ret_60d_pct": -10.3,
-      "price": 156.54,
-      "ma50": 172.65,
-      "position": {
-        "status": "OPEN",
-        "entry_date": "2026-11-16",
-        "entry_price": 164.76,
-        "current_price": 156.54,
-        "pnl_pct": -5.0,
-        "days_held": 30,
-        "ma50_price": 172.65,
-        "dist_to_exit_pct": 10.3
-      }
-    },
-    {
-      "ticker": "XLE",
-      "name": "Energie",
-      "score": 2,
-      "action": "NEUTRAL",
-      "buy_signals": [
-        "F1",
-        "F2"
-      ],
-      "sell_signals": [],
-      "buy_count": 2,
-      "sell_count": 0,
-      "rsi": 32.3,
-      "cmf": -0.511,
-      "dist_ma50_pct": -10.7,
-      "rel_ret_60d_pct": 2.6,
-      "price": 57.19,
-      "ma50": 64.02,
-      "position": null
-    },
-    {
-      "ticker": "XLF",
-      "name": "Finance",
-      "score": 1,
-      "action": "NEUTRAL",
-      "buy_signals": [
-        "F1"
       ],
       "sell_signals": [],
       "buy_count": 1,
       "sell_count": 0,
-      "rsi": 23.7,
-      "cmf": -0.355,
-      "dist_ma50_pct": -5.3,
-      "rel_ret_60d_pct": 7.0,
-      "price": 53.17,
-      "ma50": 56.16,
-      "position": null
+      "rsi": null,
+      "cmf": -0.076,
+      "dist_ma50_pct": null,
+      "rel_ret_60d_pct": null,
+      "price": NaN,
+      "ma50": NaN,
+      "position": {
+        "status": "OPEN",
+        "entry_date": "2026-11-16",
+        "entry_price": 164.76,
+        "current_price": NaN,
+        "pnl_pct": NaN,
+        "days_held": 31,
+        "ma50_price": NaN,
+        "dist_to_exit_pct": NaN
+      }
     },
     {
       "ticker": "XLV",
@@ -84,20 +42,55 @@
       "score": 1,
       "action": "NEUTRAL",
       "buy_signals": [
-        "F1",
         "G1"
       ],
-      "sell_signals": [
-        "M3"
+      "sell_signals": [],
+      "buy_count": 1,
+      "sell_count": 0,
+      "rsi": null,
+      "cmf": -0.253,
+      "dist_ma50_pct": null,
+      "rel_ret_60d_pct": null,
+      "price": NaN,
+      "ma50": NaN,
+      "position": null
+    },
+    {
+      "ticker": "XLY",
+      "name": "Conso. Discret.",
+      "score": 1,
+      "action": "NEUTRAL",
+      "buy_signals": [
+        "G1"
       ],
-      "buy_count": 2,
-      "sell_count": 1,
-      "rsi": 32.6,
-      "cmf": -0.273,
-      "dist_ma50_pct": -2.6,
-      "rel_ret_60d_pct": 13.8,
-      "price": 176.34,
-      "ma50": 181.02,
+      "sell_signals": [],
+      "buy_count": 1,
+      "sell_count": 0,
+      "rsi": null,
+      "cmf": -0.063,
+      "dist_ma50_pct": null,
+      "rel_ret_60d_pct": null,
+      "price": NaN,
+      "ma50": NaN,
+      "position": null
+    },
+    {
+      "ticker": "XLI",
+      "name": "Industrie",
+      "score": 1,
+      "action": "NEUTRAL",
+      "buy_signals": [
+        "G1"
+      ],
+      "sell_signals": [],
+      "buy_count": 1,
+      "sell_count": 0,
+      "rsi": null,
+      "cmf": -0.028,
+      "dist_ma50_pct": null,
+      "rel_ret_60d_pct": null,
+      "price": NaN,
+      "ma50": NaN,
       "position": null
     },
     {
@@ -111,33 +104,29 @@
       "sell_signals": [],
       "buy_count": 1,
       "sell_count": 0,
-      "rsi": 31.3,
-      "cmf": -0.238,
-      "dist_ma50_pct": -6.2,
-      "rel_ret_60d_pct": 4.9,
-      "price": 47.94,
-      "ma50": 51.11,
+      "rsi": null,
+      "cmf": -0.198,
+      "dist_ma50_pct": null,
+      "rel_ret_60d_pct": null,
+      "price": NaN,
+      "ma50": NaN,
       "position": null
     },
     {
-      "ticker": "XLY",
-      "name": "Conso. Discret.",
+      "ticker": "XLF",
+      "name": "Finance",
       "score": 0,
       "action": "NEUTRAL",
-      "buy_signals": [
-        "G1"
-      ],
-      "sell_signals": [
-        "M3"
-      ],
-      "buy_count": 1,
-      "sell_count": 1,
-      "rsi": 35.3,
-      "cmf": -0.092,
-      "dist_ma50_pct": -2.7,
-      "rel_ret_60d_pct": 10.9,
-      "price": 113.33,
-      "ma50": 116.53,
+      "buy_signals": [],
+      "sell_signals": [],
+      "buy_count": 0,
+      "sell_count": 0,
+      "rsi": null,
+      "cmf": -0.312,
+      "dist_ma50_pct": null,
+      "rel_ret_60d_pct": null,
+      "price": NaN,
+      "ma50": NaN,
       "position": null
     },
     {
@@ -149,91 +138,80 @@
       "sell_signals": [],
       "buy_count": 0,
       "sell_count": 0,
-      "rsi": 58.7,
-      "cmf": -0.079,
-      "dist_ma50_pct": 1.3,
-      "rel_ret_60d_pct": 5.8,
-      "price": 108.8,
-      "ma50": 107.37,
-      "position": null
-    },
-    {
-      "ticker": "XLI",
-      "name": "Industrie",
-      "score": 0,
-      "action": "NEUTRAL",
-      "buy_signals": [
-        "G1"
-      ],
-      "sell_signals": [
-        "M1"
-      ],
-      "buy_count": 1,
-      "sell_count": 1,
-      "rsi": 45.1,
-      "cmf": -0.043,
-      "dist_ma50_pct": -3.9,
-      "rel_ret_60d_pct": 4.0,
-      "price": 160.12,
-      "ma50": 166.57,
+      "rsi": null,
+      "cmf": -0.034,
+      "dist_ma50_pct": null,
+      "rel_ret_60d_pct": null,
+      "price": NaN,
+      "ma50": NaN,
       "position": null
     },
     {
       "ticker": "XLP",
       "name": "Conso. Essentiels",
-      "score": -1,
-      "action": "AVOID",
+      "score": 0,
+      "action": "NEUTRAL",
       "buy_signals": [],
-      "sell_signals": [
-        "M3"
-      ],
+      "sell_signals": [],
       "buy_count": 0,
-      "sell_count": 1,
-      "rsi": 26.0,
-      "cmf": -0.178,
-      "dist_ma50_pct": -1.8,
-      "rel_ret_60d_pct": 16.0,
-      "price": 87.72,
-      "ma50": 89.35,
+      "sell_count": 0,
+      "rsi": null,
+      "cmf": -0.137,
+      "dist_ma50_pct": null,
+      "rel_ret_60d_pct": null,
+      "price": NaN,
+      "ma50": NaN,
       "position": null
     },
     {
-      "ticker": "XLRE",
-      "name": "Immobilier",
-      "score": -1,
-      "action": "AVOID",
+      "ticker": "XLE",
+      "name": "Energie",
+      "score": 0,
+      "action": "NEUTRAL",
       "buy_signals": [],
-      "sell_signals": [
-        "M3"
-      ],
+      "sell_signals": [],
       "buy_count": 0,
-      "sell_count": 1,
-      "rsi": 48.5,
-      "cmf": -0.161,
-      "dist_ma50_pct": 1.2,
-      "rel_ret_60d_pct": 13.0,
-      "price": 43.76,
-      "ma50": 43.22,
+      "sell_count": 0,
+      "rsi": null,
+      "cmf": -0.485,
+      "dist_ma50_pct": null,
+      "rel_ret_60d_pct": null,
+      "price": NaN,
+      "ma50": NaN,
       "position": null
     },
     {
       "ticker": "XLU",
       "name": "Services Publics",
-      "score": -2,
-      "action": "AVOID",
+      "score": 0,
+      "action": "NEUTRAL",
       "buy_signals": [],
-      "sell_signals": [
-        "M1",
-        "M3"
-      ],
+      "sell_signals": [],
       "buy_count": 0,
-      "sell_count": 2,
-      "rsi": 33.1,
+      "sell_count": 0,
+      "rsi": null,
+      "cmf": -0.081,
+      "dist_ma50_pct": null,
+      "rel_ret_60d_pct": null,
+      "price": NaN,
+      "ma50": NaN,
+      "position": null
+    },
+    {
+      "ticker": "XLRE",
+      "name": "Immobilier",
+      "score": 0,
+      "action": "NEUTRAL",
+      "buy_signals": [],
+      "sell_signals": [],
+      "buy_count": 0,
+      "sell_count": 0,
+      "rsi": null,
       "cmf": -0.126,
-      "dist_ma50_pct": -2.3,
-      "rel_ret_60d_pct": 13.5,
-      "price": 41.96,
-      "ma50": 42.97,
+      "dist_ma50_pct": null,
+      "rel_ret_60d_pct": null,
+      "price": NaN,
+      "ma50": NaN,
       "position": null
     }
   ]
