@@ -2,483 +2,483 @@
   "etf": "XLC",
   "sector_name": "Communication",
   "sector_color": "#ec4899",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "stocks": [
     {
       "id": "FOXA",
       "name": "FOXA",
-      "return_5d": -0.02444,
-      "return_20d": 0.05226,
-      "volume_ratio": 0.94,
+      "return_5d": -0.02824,
+      "return_20d": 0.0747,
+      "volume_ratio": 2.29,
       "momentum_phase": "leading",
       "phase_value": 50.0,
-      "phase_delta": -33.0,
+      "phase_delta": -27.1,
       "rs_ratio": 100.0,
       "rs_momentum": 100.0,
-      "rsi": 71.7,
+      "rsi": 64.6,
       "sector_relative": "laggard",
-      "days_in_phase": 2,
+      "days_in_phase": 3,
       "previous_phase": "lagging",
-      "weight": 3.5
+      "weight": 3.4
     },
     {
       "id": "FOX",
       "name": "FOX",
-      "return_5d": -0.02947,
-      "return_20d": 0.04959,
-      "volume_ratio": 1.16,
+      "return_5d": -0.03545,
+      "return_20d": 0.06967,
+      "volume_ratio": 3.29,
       "momentum_phase": "leading",
       "phase_value": 50.0,
-      "phase_delta": -33.6,
+      "phase_delta": -26.9,
       "rs_ratio": 100.0,
       "rs_momentum": 100.0,
-      "rsi": 68.7,
+      "rsi": 61.1,
       "sector_relative": "laggard",
-      "days_in_phase": 2,
+      "days_in_phase": 3,
       "previous_phase": "lagging",
-      "weight": 0.6
+      "weight": 0.7
     },
     {
       "id": "LYV",
       "name": "LYV",
-      "return_5d": -0.0045,
-      "return_20d": 0.06031,
-      "volume_ratio": 1.37,
+      "return_5d": -0.03986,
+      "return_20d": 0.05001,
+      "volume_ratio": 1.55,
       "momentum_phase": "leading",
       "phase_value": 50.0,
-      "phase_delta": -28.2,
+      "phase_delta": -22.7,
       "rs_ratio": 100.0,
       "rs_momentum": 100.0,
-      "rsi": 76.0,
+      "rsi": 61.7,
       "sector_relative": "laggard",
-      "days_in_phase": 4,
+      "days_in_phase": 5,
       "previous_phase": "weakening",
-      "weight": 5.3
+      "weight": 5.1
     },
     {
       "id": "META",
       "name": "META",
-      "return_5d": 0.0448,
-      "return_20d": 0.10067,
-      "volume_ratio": 1.08,
+      "return_5d": 0.02473,
+      "return_20d": 0.18134,
+      "volume_ratio": 1.24,
       "momentum_phase": "leading",
       "phase_value": 50.0,
-      "phase_delta": -46.1,
+      "phase_delta": -50.0,
       "rs_ratio": 100.0,
       "rs_momentum": 100.0,
-      "rsi": 67.7,
+      "rsi": 68.8,
       "sector_relative": "laggard",
-      "days_in_phase": 4,
+      "days_in_phase": 5,
       "previous_phase": "improving",
       "weight": 100.0
     },
     {
       "id": "SKYD",
       "name": "SKYD",
-      "return_5d": 0.10245,
-      "return_20d": 0.15234,
-      "volume_ratio": 2.2,
+      "return_5d": 0.19688,
+      "return_20d": 0.33281,
+      "volume_ratio": 3.36,
       "momentum_phase": "leading",
       "phase_value": 50.0,
-      "phase_delta": -28.9,
+      "phase_delta": -50.0,
       "rs_ratio": 100.0,
       "rs_momentum": 100.0,
-      "rsi": 77.3,
+      "rsi": 83.3,
       "sector_relative": "laggard",
-      "days_in_phase": 1,
+      "days_in_phase": 2,
       "previous_phase": "lagging",
-      "weight": 1.3
+      "weight": 1.6
     },
     {
       "id": "VZ",
       "name": "VZ",
-      "return_5d": -0.00375,
-      "return_20d": 0.03685,
-      "volume_ratio": 0.96,
+      "return_5d": 0.01127,
+      "return_20d": 0.05969,
+      "volume_ratio": 3.07,
       "momentum_phase": "leading",
       "phase_value": 50.0,
-      "phase_delta": 8.6,
+      "phase_delta": 25.1,
       "rs_ratio": 100.0,
       "rs_momentum": 100.0,
-      "rsi": 54.2,
+      "rsi": 56.8,
       "sector_relative": "laggard",
-      "days_in_phase": 35,
+      "days_in_phase": 36,
       "previous_phase": "lagging",
-      "weight": 9.3
+      "weight": 10.2
     },
     {
       "id": "GOOGL",
       "name": "GOOGL",
-      "return_5d": -0.02199,
-      "return_20d": -0.05748,
-      "volume_ratio": 0.93,
+      "return_5d": 0.04118,
+      "return_20d": 0.02742,
+      "volume_ratio": 1.5,
       "momentum_phase": "improving",
       "phase_value": 50.0,
-      "phase_delta": 24.3,
+      "phase_delta": 50.0,
       "rs_ratio": 100.0,
       "rs_momentum": 100.0,
-      "rsi": 45.3,
+      "rsi": 53.0,
       "sector_relative": "laggard",
-      "days_in_phase": 5,
+      "days_in_phase": 6,
       "previous_phase": "lagging",
-      "weight": 94.8
+      "weight": 95.9
     },
     {
       "id": "GOOG",
       "name": "GOOG",
-      "return_5d": -0.02378,
-      "return_20d": -0.06101,
-      "volume_ratio": 1.11,
+      "return_5d": 0.03961,
+      "return_20d": 0.01655,
+      "volume_ratio": 1.9,
       "momentum_phase": "improving",
       "phase_value": 50.0,
-      "phase_delta": 26.4,
+      "phase_delta": 50.0,
       "rs_ratio": 100.0,
       "rs_momentum": 100.0,
-      "rsi": 43.8,
+      "rsi": 51.8,
       "sector_relative": "laggard",
-      "days_in_phase": 7,
+      "days_in_phase": 8,
       "previous_phase": "lagging",
-      "weight": 60.9
+      "weight": 63.4
     },
     {
       "id": "NWSA",
       "name": "NWSA",
-      "return_5d": -0.02428,
-      "return_20d": -0.01569,
-      "volume_ratio": 0.84,
+      "return_5d": -0.01263,
+      "return_20d": 0.01896,
+      "volume_ratio": 2.06,
       "momentum_phase": "improving",
       "phase_value": 50.0,
-      "phase_delta": -46.2,
+      "phase_delta": -28.9,
       "rs_ratio": 100.0,
       "rs_momentum": 100.0,
-      "rsi": 45.4,
+      "rsi": 43.2,
       "sector_relative": "laggard",
-      "days_in_phase": 5,
+      "days_in_phase": 6,
       "previous_phase": "lagging",
       "weight": 0.8
     },
     {
       "id": "NWS",
       "name": "NWS",
-      "return_5d": -0.02096,
-      "return_20d": -0.0072,
-      "volume_ratio": 0.73,
+      "return_5d": -0.0075,
+      "return_20d": 0.03596,
+      "volume_ratio": 2.07,
       "momentum_phase": "improving",
       "phase_value": 50.0,
-      "phase_delta": -44.6,
+      "phase_delta": -29.9,
       "rs_ratio": 100.0,
       "rs_momentum": 100.0,
-      "rsi": 50.2,
+      "rsi": 48.3,
       "sector_relative": "laggard",
-      "days_in_phase": 1,
+      "days_in_phase": 2,
       "previous_phase": "lagging",
       "weight": 0.3
     },
     {
       "id": "RDDT",
       "name": "RDDT",
-      "return_5d": 0.04619,
-      "return_20d": 0.03986,
-      "volume_ratio": 1.03,
+      "return_5d": 0.06067,
+      "return_20d": 0.11849,
+      "volume_ratio": 2.88,
       "momentum_phase": "improving",
       "phase_value": 50.0,
       "phase_delta": -50.0,
       "rs_ratio": 100.0,
       "rs_momentum": 100.0,
-      "rsi": 66.4,
+      "rsi": 67.1,
       "sector_relative": "laggard",
-      "days_in_phase": 4,
+      "days_in_phase": 5,
       "previous_phase": "lagging",
-      "weight": 3.7
+      "weight": 3.9
     },
     {
       "id": "APP",
       "name": "APP",
-      "return_5d": 0.02245,
-      "return_20d": 0.14658,
-      "volume_ratio": 0.81,
+      "return_5d": 0.00346,
+      "return_20d": 0.18748,
+      "volume_ratio": 2.33,
       "momentum_phase": "weakening",
       "phase_value": 50.0,
-      "phase_delta": 50.0,
+      "phase_delta": 45.5,
       "rs_ratio": 100.0,
       "rs_momentum": 100.0,
-      "rsi": 68.9,
+      "rsi": 65.4,
       "sector_relative": "laggard",
-      "days_in_phase": 3,
+      "days_in_phase": 4,
       "previous_phase": "leading",
-      "weight": 21.9
+      "weight": 22.8
     },
     {
       "id": "CHTR",
       "name": "CHTR",
-      "return_5d": -0.01266,
-      "return_20d": 0.23824,
-      "volume_ratio": 0.76,
+      "return_5d": -0.01491,
+      "return_20d": 0.30005,
+      "volume_ratio": 1.45,
       "momentum_phase": "weakening",
       "phase_value": 50.0,
       "phase_delta": -50.0,
       "rs_ratio": 100.0,
       "rs_momentum": 100.0,
-      "rsi": 69.3,
+      "rsi": 66.3,
       "sector_relative": "laggard",
-      "days_in_phase": 9,
+      "days_in_phase": 10,
       "previous_phase": "leading",
-      "weight": 5.5
+      "weight": 5.4
     },
     {
       "id": "CMCSA",
       "name": "CMCSA",
-      "return_5d": -0.02626,
-      "return_20d": 0.01387,
-      "volume_ratio": 0.92,
+      "return_5d": -0.03184,
+      "return_20d": 0.02735,
+      "volume_ratio": 2.29,
       "momentum_phase": "weakening",
       "phase_value": 50.0,
-      "phase_delta": 13.9,
+      "phase_delta": 21.0,
       "rs_ratio": 100.0,
       "rs_momentum": 100.0,
-      "rsi": 49.0,
+      "rsi": 45.8,
       "sector_relative": "laggard",
-      "days_in_phase": 3,
+      "days_in_phase": 4,
       "previous_phase": "lagging",
-      "weight": 7.4
+      "weight": 7.6
     },
     {
       "id": "TKO",
       "name": "TKO",
-      "return_5d": 0.06595,
-      "return_20d": 0.16816,
-      "volume_ratio": 1.25,
+      "return_5d": -0.01509,
+      "return_20d": 0.16445,
+      "volume_ratio": 1.67,
       "momentum_phase": "weakening",
       "phase_value": 50.0,
-      "phase_delta": -7.9,
+      "phase_delta": -33.1,
       "rs_ratio": 100.0,
       "rs_momentum": 100.0,
-      "rsi": 87.9,
+      "rsi": 68.0,
       "sector_relative": "laggard",
-      "days_in_phase": 8,
+      "days_in_phase": 9,
       "previous_phase": "leading",
-      "weight": 2.5
+      "weight": 2.3
     },
     {
       "id": "DIS",
       "name": "DIS",
-      "return_5d": -0.03919,
-      "return_20d": 0.03972,
-      "volume_ratio": 0.84,
+      "return_5d": -0.03302,
+      "return_20d": 0.05906,
+      "volume_ratio": 1.69,
       "momentum_phase": "weakening",
       "phase_value": 50.0,
-      "phase_delta": -20.8,
+      "phase_delta": -2.1,
       "rs_ratio": 100.0,
       "rs_momentum": 100.0,
-      "rsi": 54.7,
+      "rsi": 50.4,
       "sector_relative": "laggard",
-      "days_in_phase": 21,
+      "days_in_phase": 22,
       "previous_phase": "leading",
-      "weight": 15.5
+      "weight": 15.2
     },
     {
       "id": "T",
       "name": "T",
-      "return_5d": -0.00178,
-      "return_20d": 0.02187,
-      "volume_ratio": 0.8,
+      "return_5d": 0.01021,
+      "return_20d": 0.04165,
+      "volume_ratio": 1.91,
       "momentum_phase": "lagging",
       "phase_value": 50.0,
-      "phase_delta": 20.7,
+      "phase_delta": 33.4,
       "rs_ratio": 100.0,
       "rs_momentum": 100.0,
-      "rsi": 39.0,
+      "rsi": 41.2,
       "sector_relative": "laggard",
-      "days_in_phase": 4,
+      "days_in_phase": 5,
       "previous_phase": "leading",
-      "weight": 9.9
+      "weight": 10.1
     },
     {
       "id": "ECHO",
       "name": "ECHO",
-      "return_5d": 0.00679,
-      "return_20d": -0.02156,
-      "volume_ratio": 1.58,
+      "return_5d": 0.06119,
+      "return_20d": 0.08222,
+      "volume_ratio": 2.15,
       "momentum_phase": "lagging",
       "phase_value": 50.0,
-      "phase_delta": 36.7,
+      "phase_delta": 27.9,
       "rs_ratio": 100.0,
       "rs_momentum": 100.0,
-      "rsi": 69.7,
+      "rsi": 72.1,
       "sector_relative": "laggard",
-      "days_in_phase": 14,
+      "days_in_phase": 15,
       "previous_phase": "leading",
-      "weight": 3.3
+      "weight": 3.5
     },
     {
       "id": "NFLX",
       "name": "NFLX",
-      "return_5d": -0.0065,
-      "return_20d": -0.00368,
-      "volume_ratio": 1.03,
+      "return_5d": -0.02278,
+      "return_20d": 0.03455,
+      "volume_ratio": 2.03,
       "momentum_phase": "lagging",
       "phase_value": 50.0,
-      "phase_delta": -1.1,
+      "phase_delta": -29.1,
       "rs_ratio": 100.0,
       "rs_momentum": 100.0,
-      "rsi": 50.7,
+      "rsi": 48.3,
       "sector_relative": "laggard",
-      "days_in_phase": 24,
+      "days_in_phase": 25,
       "previous_phase": "improving",
-      "weight": 23.0
+      "weight": 23.5
     },
     {
       "id": "OMC",
       "name": "OMC",
-      "return_5d": -0.07299,
-      "return_20d": -0.03493,
-      "volume_ratio": 1.25,
+      "return_5d": -0.04725,
+      "return_20d": 0.00152,
+      "volume_ratio": 2.93,
       "momentum_phase": "lagging",
       "phase_value": 50.0,
-      "phase_delta": 23.3,
+      "phase_delta": 46.6,
       "rs_ratio": 100.0,
       "rs_momentum": 100.0,
-      "rsi": 35.3,
+      "rsi": 32.0,
       "sector_relative": "laggard",
-      "days_in_phase": 1,
+      "days_in_phase": 2,
       "previous_phase": "weakening",
-      "weight": 2.2
+      "weight": 2.3
     },
     {
       "id": "TMUS",
       "name": "TMUS",
-      "return_5d": -0.04559,
-      "return_20d": -0.05405,
-      "volume_ratio": 0.98,
+      "return_5d": -0.01131,
+      "return_20d": -0.03044,
+      "volume_ratio": 2.62,
       "momentum_phase": "lagging",
       "phase_value": 50.0,
       "phase_delta": 50.0,
       "rs_ratio": 100.0,
       "rs_momentum": 100.0,
-      "rsi": 30.0,
+      "rsi": 26.3,
       "sector_relative": "laggard",
-      "days_in_phase": 6,
+      "days_in_phase": 7,
       "previous_phase": "leading",
-      "weight": 7.3
+      "weight": 7.8
     },
     {
       "id": "TTWO",
       "name": "TTWO",
-      "return_5d": -0.10726,
-      "return_20d": -0.06939,
-      "volume_ratio": 0.78,
+      "return_5d": -0.11411,
+      "return_20d": -0.01514,
+      "volume_ratio": 1.41,
       "momentum_phase": "lagging",
       "phase_value": 50.0,
-      "phase_delta": 50.0,
+      "phase_delta": 40.0,
       "rs_ratio": 100.0,
       "rs_momentum": 100.0,
-      "rsi": 35.4,
+      "rsi": 36.2,
       "sector_relative": "laggard",
-      "days_in_phase": 1,
+      "days_in_phase": 2,
       "previous_phase": "leading",
-      "weight": 8.6
+      "weight": 8.1
     }
   ],
   "correlations": [
     {
       "source": "GOOGL",
       "target": "GOOG",
-      "correlation": 0.998
+      "correlation": 0.999
     },
     {
       "source": "FOXA",
       "target": "FOX",
-      "correlation": 0.986
+      "correlation": 0.983
     },
     {
       "source": "NWSA",
       "target": "NWS",
-      "correlation": 0.942
+      "correlation": 0.921
     },
     {
       "source": "CHTR",
       "target": "CMCSA",
-      "correlation": 0.866
+      "correlation": 0.87
     },
     {
       "source": "NWS",
       "target": "OMC",
-      "correlation": 0.828
-    },
-    {
-      "source": "RDDT",
-      "target": "TKO",
-      "correlation": 0.821
-    },
-    {
-      "source": "NWSA",
-      "target": "OMC",
-      "correlation": 0.798
+      "correlation": 0.81
     },
     {
       "source": "META",
       "target": "NFLX",
-      "correlation": 0.797
-    },
-    {
-      "source": "FOX",
-      "target": "LYV",
-      "correlation": 0.767
-    },
-    {
-      "source": "DIS",
-      "target": "OMC",
-      "correlation": 0.767
-    },
-    {
-      "source": "APP",
-      "target": "ECHO",
-      "correlation": 0.742
-    },
-    {
-      "source": "RDDT",
-      "target": "ECHO",
-      "correlation": 0.734
+      "correlation": 0.786
     },
     {
       "source": "NWSA",
-      "target": "CHTR",
-      "correlation": 0.721
-    },
-    {
-      "source": "VZ",
-      "target": "T",
-      "correlation": 0.715
+      "target": "OMC",
+      "correlation": 0.765
     },
     {
       "source": "FOX",
-      "target": "NWSA",
-      "correlation": 0.711
-    },
-    {
-      "source": "META",
-      "target": "APP",
-      "correlation": 0.711
-    },
-    {
-      "source": "FOXA",
       "target": "LYV",
-      "correlation": 0.71
+      "correlation": 0.764
     },
     {
       "source": "LYV",
       "target": "TKO",
-      "correlation": 0.706
+      "correlation": 0.763
+    },
+    {
+      "source": "DIS",
+      "target": "OMC",
+      "correlation": 0.731
+    },
+    {
+      "source": "VZ",
+      "target": "T",
+      "correlation": 0.727
+    },
+    {
+      "source": "RDDT",
+      "target": "ECHO",
+      "correlation": 0.709
+    },
+    {
+      "source": "FOXA",
+      "target": "LYV",
+      "correlation": 0.703
     },
     {
       "source": "META",
       "target": "ECHO",
-      "correlation": 0.706
+      "correlation": 0.693
     },
     {
-      "source": "LYV",
+      "source": "NWSA",
+      "target": "CHTR",
+      "correlation": 0.687
+    },
+    {
+      "source": "META",
+      "target": "APP",
+      "correlation": 0.672
+    },
+    {
+      "source": "GOOGL",
+      "target": "ECHO",
+      "correlation": 0.672
+    },
+    {
+      "source": "APP",
+      "target": "ECHO",
+      "correlation": 0.67
+    },
+    {
+      "source": "META",
       "target": "RDDT",
-      "correlation": 0.697
+      "correlation": 0.669
+    },
+    {
+      "source": "GOOG",
+      "target": "ECHO",
+      "correlation": 0.667
     }
   ]
 }
