@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-22",
-  "timestamp": "2026-12-23T02:40:37Z",
+  "date": "2026-12-23",
+  "timestamp": "2026-12-24T02:50:34Z",
   "summary": {
     "buy_count": 0,
-    "avoid_count": 0,
-    "neutral_count": 11,
+    "avoid_count": 2,
+    "neutral_count": 9,
     "open_positions": 1
   },
   "sectors": [
@@ -14,26 +14,29 @@
       "score": 1,
       "action": "NEUTRAL",
       "buy_signals": [
+        "R1",
         "G1"
       ],
-      "sell_signals": [],
-      "buy_count": 1,
-      "sell_count": 0,
-      "rsi": null,
-      "cmf": 0.188,
-      "dist_ma50_pct": null,
-      "rel_ret_60d_pct": null,
-      "price": NaN,
-      "ma50": NaN,
+      "sell_signals": [
+        "M1"
+      ],
+      "buy_count": 2,
+      "sell_count": 1,
+      "rsi": 50.0,
+      "cmf": 0.255,
+      "dist_ma50_pct": -1.5,
+      "rel_ret_60d_pct": -10.5,
+      "price": 166.81,
+      "ma50": 169.28,
       "position": {
         "status": "OPEN",
         "entry_date": "2026-11-16",
         "entry_price": 164.76,
-        "current_price": NaN,
-        "pnl_pct": NaN,
-        "days_held": 36,
-        "ma50_price": NaN,
-        "dist_to_exit_pct": NaN
+        "current_price": 166.81,
+        "pnl_pct": 1.2,
+        "days_held": 37,
+        "ma50_price": 169.28,
+        "dist_to_exit_pct": 1.5
       }
     },
     {
@@ -47,50 +50,12 @@
       "sell_signals": [],
       "buy_count": 1,
       "sell_count": 0,
-      "rsi": null,
-      "cmf": -0.02,
-      "dist_ma50_pct": null,
-      "rel_ret_60d_pct": null,
-      "price": NaN,
-      "ma50": NaN,
-      "position": null
-    },
-    {
-      "ticker": "XLY",
-      "name": "Conso. Discret.",
-      "score": 1,
-      "action": "NEUTRAL",
-      "buy_signals": [
-        "G1"
-      ],
-      "sell_signals": [],
-      "buy_count": 1,
-      "sell_count": 0,
-      "rsi": null,
-      "cmf": 0.106,
-      "dist_ma50_pct": null,
-      "rel_ret_60d_pct": null,
-      "price": NaN,
-      "ma50": NaN,
-      "position": null
-    },
-    {
-      "ticker": "XLI",
-      "name": "Industrie",
-      "score": 1,
-      "action": "NEUTRAL",
-      "buy_signals": [
-        "G1"
-      ],
-      "sell_signals": [],
-      "buy_count": 1,
-      "sell_count": 0,
-      "rsi": null,
-      "cmf": 0.174,
-      "dist_ma50_pct": null,
-      "rel_ret_60d_pct": null,
-      "price": NaN,
-      "ma50": NaN,
+      "rsi": 44.0,
+      "cmf": -0.07,
+      "dist_ma50_pct": -0.8,
+      "rel_ret_60d_pct": 9.3,
+      "price": 179.76,
+      "ma50": 181.19,
       "position": null
     },
     {
@@ -104,12 +69,12 @@
       "sell_signals": [],
       "buy_count": 1,
       "sell_count": 0,
-      "rsi": null,
-      "cmf": -0.021,
-      "dist_ma50_pct": null,
-      "rel_ret_60d_pct": null,
-      "price": NaN,
-      "ma50": NaN,
+      "rsi": 35.1,
+      "cmf": -0.055,
+      "dist_ma50_pct": -2.7,
+      "rel_ret_60d_pct": 4.8,
+      "price": 49.31,
+      "ma50": 50.67,
       "position": null
     },
     {
@@ -121,12 +86,33 @@
       "sell_signals": [],
       "buy_count": 0,
       "sell_count": 0,
-      "rsi": null,
-      "cmf": -0.097,
-      "dist_ma50_pct": null,
-      "rel_ret_60d_pct": null,
-      "price": NaN,
-      "ma50": NaN,
+      "rsi": 43.8,
+      "cmf": -0.073,
+      "dist_ma50_pct": -0.9,
+      "rel_ret_60d_pct": 6.8,
+      "price": 55.52,
+      "ma50": 56.0,
+      "position": null
+    },
+    {
+      "ticker": "XLY",
+      "name": "Conso. Discret.",
+      "score": 0,
+      "action": "NEUTRAL",
+      "buy_signals": [
+        "G1"
+      ],
+      "sell_signals": [
+        "M3"
+      ],
+      "buy_count": 1,
+      "sell_count": 1,
+      "rsi": 42.9,
+      "cmf": 0.145,
+      "dist_ma50_pct": 1.4,
+      "rel_ret_60d_pct": 12.3,
+      "price": 118.39,
+      "ma50": 116.81,
       "position": null
     },
     {
@@ -139,7 +125,7 @@
       "buy_count": 0,
       "sell_count": 0,
       "rsi": null,
-      "cmf": 0.131,
+      "cmf": 0.126,
       "dist_ma50_pct": null,
       "rel_ret_60d_pct": null,
       "price": NaN,
@@ -147,20 +133,24 @@
       "position": null
     },
     {
-      "ticker": "XLP",
-      "name": "Conso. Essentiels",
+      "ticker": "XLI",
+      "name": "Industrie",
       "score": 0,
       "action": "NEUTRAL",
-      "buy_signals": [],
-      "sell_signals": [],
-      "buy_count": 0,
-      "sell_count": 0,
-      "rsi": null,
-      "cmf": -0.076,
-      "dist_ma50_pct": null,
-      "rel_ret_60d_pct": null,
-      "price": NaN,
-      "ma50": NaN,
+      "buy_signals": [
+        "G1"
+      ],
+      "sell_signals": [
+        "M1"
+      ],
+      "buy_count": 1,
+      "sell_count": 1,
+      "rsi": 44.6,
+      "cmf": 0.2,
+      "dist_ma50_pct": 1.7,
+      "rel_ret_60d_pct": 3.6,
+      "price": 168.57,
+      "ma50": 165.82,
       "position": null
     },
     {
@@ -172,29 +162,12 @@
       "sell_signals": [],
       "buy_count": 0,
       "sell_count": 0,
-      "rsi": null,
-      "cmf": -0.199,
-      "dist_ma50_pct": null,
-      "rel_ret_60d_pct": null,
-      "price": NaN,
-      "ma50": NaN,
-      "position": null
-    },
-    {
-      "ticker": "XLU",
-      "name": "Services Publics",
-      "score": 0,
-      "action": "NEUTRAL",
-      "buy_signals": [],
-      "sell_signals": [],
-      "buy_count": 0,
-      "sell_count": 0,
-      "rsi": null,
-      "cmf": 0.064,
-      "dist_ma50_pct": null,
-      "rel_ret_60d_pct": null,
-      "price": NaN,
-      "ma50": NaN,
+      "rsi": 46.2,
+      "cmf": -0.137,
+      "dist_ma50_pct": -2.5,
+      "rel_ret_60d_pct": 4.2,
+      "price": 61.54,
+      "ma50": 63.13,
       "position": null
     },
     {
@@ -207,11 +180,49 @@
       "buy_count": 0,
       "sell_count": 0,
       "rsi": null,
-      "cmf": -0.048,
+      "cmf": -0.021,
       "dist_ma50_pct": null,
       "rel_ret_60d_pct": null,
       "price": NaN,
       "ma50": NaN,
+      "position": null
+    },
+    {
+      "ticker": "XLP",
+      "name": "Conso. Essentiels",
+      "score": -1,
+      "action": "AVOID",
+      "buy_signals": [],
+      "sell_signals": [
+        "M3"
+      ],
+      "buy_count": 0,
+      "sell_count": 1,
+      "rsi": 37.0,
+      "cmf": -0.126,
+      "dist_ma50_pct": -0.7,
+      "rel_ret_60d_pct": 12.6,
+      "price": 88.37,
+      "ma50": 88.98,
+      "position": null
+    },
+    {
+      "ticker": "XLU",
+      "name": "Services Publics",
+      "score": -1,
+      "action": "AVOID",
+      "buy_signals": [],
+      "sell_signals": [
+        "M3"
+      ],
+      "buy_count": 0,
+      "sell_count": 1,
+      "rsi": 41.0,
+      "cmf": 0.016,
+      "dist_ma50_pct": 1.3,
+      "rel_ret_60d_pct": 13.6,
+      "price": 43.35,
+      "ma50": 42.79,
       "position": null
     }
   ]
