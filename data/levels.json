@@ -1,1916 +1,1916 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "stocks": {
     "ALB": {
-      "price": 79.56,
-      "date": "30/12/2026",
-      "score": 49,
-      "verdict": "SIGNAL FAIBLE",
-      "verdict_text": "Peu de catalyseurs pour un rebond",
+      "price": 81.12,
+      "date": "31/12/2026",
+      "score": 54,
+      "verdict": "SIGNAL CORRECT",
+      "verdict_text": "Conditions acceptables",
       "trend": "Baisse",
       "swing_high": 142.86,
       "swing_low": 75.96,
-      "rsi": 45.3,
+      "rsi": 59.5,
       "rsi_label": "Neutre",
-      "dist_ma50": -8.1,
+      "dist_ma50": -6.0,
       "ma50_label": "En-dessous",
       "supports": [
         {
-          "price": 78.67,
-          "dist_pct": -1.1,
-          "strength": 1
+          "price": 80.15,
+          "dist_pct": -1.2,
+          "strength": 3
         },
         {
-          "price": 77.77,
-          "dist_pct": -2.2,
+          "price": 77.53,
+          "dist_pct": -4.4,
           "strength": 1
         },
         {
           "price": 76.15,
-          "dist_pct": -4.3,
+          "dist_pct": -6.1,
           "strength": 3
         },
         {
-          "price": 74.32,
-          "dist_pct": -6.6,
+          "price": 70.0,
+          "dist_pct": -13.7,
           "strength": 1
         }
       ],
       "resistances": [
         {
-          "price": 80.28,
-          "dist_pct": 0.9,
+          "price": 81.46,
+          "dist_pct": 0.4,
           "strength": 3
         },
         {
-          "price": 81.24,
-          "dist_pct": 2.1,
-          "strength": 3
-        },
-        {
-          "price": 82.53,
-          "dist_pct": 3.7,
-          "strength": 2
-        },
-        {
-          "price": 83.79,
-          "dist_pct": 5.3,
-          "strength": 1
-        }
-      ]
-    },
-    "AMAT": {
-      "price": 291.13,
-      "date": "30/12/2026",
-      "score": 59,
-      "verdict": "SIGNAL CORRECT",
-      "verdict_text": "Conditions acceptables",
-      "trend": "Baisse",
-      "swing_high": 612.56,
-      "swing_low": 288.44,
-      "rsi": 38.7,
-      "rsi_label": "Bas",
-      "dist_ma50": -15.0,
-      "ma50_label": "Bien en-dessous",
-      "supports": [
-        {
-          "price": 288.33,
-          "dist_pct": -1.0,
-          "strength": 3
-        },
-        {
-          "price": 281.21,
-          "dist_pct": -3.4,
-          "strength": 2
-        },
-        {
-          "price": 275.0,
-          "dist_pct": -5.5,
+          "price": 82.92,
+          "dist_pct": 2.2,
           "strength": 1
         },
         {
-          "price": 265.7,
-          "dist_pct": -8.7,
-          "strength": 1
-        }
-      ],
-      "resistances": [
-        {
-          "price": 293.13,
-          "dist_pct": 0.7,
-          "strength": 1
-        },
-        {
-          "price": 298.47,
-          "dist_pct": 2.5,
-          "strength": 3
-        },
-        {
-          "price": 304.5,
+          "price": 84.82,
           "dist_pct": 4.6,
           "strength": 1
         },
         {
-          "price": 310.06,
-          "dist_pct": 6.5,
-          "strength": 4
+          "price": 86.35,
+          "dist_pct": 6.4,
+          "strength": 3
         }
       ]
     },
-    "APTV": {
-      "price": 36.66,
-      "date": "30/12/2026",
+    "AMAT": {
+      "price": 286.24,
+      "date": "31/12/2026",
       "score": 49,
       "verdict": "SIGNAL FAIBLE",
       "verdict_text": "Peu de catalyseurs pour un rebond",
       "trend": "Baisse",
-      "swing_high": 61.74,
-      "swing_low": 33.75,
-      "rsi": 49.3,
+      "swing_high": 612.56,
+      "swing_low": 283.4,
+      "rsi": 45.9,
       "rsi_label": "Neutre",
-      "dist_ma50": -5.9,
-      "ma50_label": "En-dessous",
+      "dist_ma50": -15.8,
+      "ma50_label": "Bien en-dessous",
       "supports": [
         {
-          "price": 36.2,
-          "dist_pct": -1.3,
+          "price": 282.24,
+          "dist_pct": -1.4,
           "strength": 1
         },
         {
-          "price": 35.73,
-          "dist_pct": -2.5,
+          "price": 278.18,
+          "dist_pct": -2.8,
+          "strength": 2
+        },
+        {
+          "price": 275.0,
+          "dist_pct": -3.9,
           "strength": 1
         },
         {
-          "price": 34.94,
-          "dist_pct": -4.7,
+          "price": 265.08,
+          "dist_pct": -7.4,
+          "strength": 1
+        }
+      ],
+      "resistances": [
+        {
+          "price": 287.35,
+          "dist_pct": 0.4,
           "strength": 3
         },
         {
-          "price": 34.18,
-          "dist_pct": -6.8,
+          "price": 291.4,
+          "dist_pct": 1.8,
+          "strength": 1
+        },
+        {
+          "price": 299.1,
+          "dist_pct": 4.5,
+          "strength": 3
+        },
+        {
+          "price": 309.35,
+          "dist_pct": 8.1,
+          "strength": 3
+        }
+      ]
+    },
+    "APTV": {
+      "price": 36.54,
+      "date": "31/12/2026",
+      "score": 49,
+      "verdict": "SIGNAL FAIBLE",
+      "verdict_text": "Peu de catalyseurs pour un rebond",
+      "trend": "Baisse",
+      "swing_high": 60.0,
+      "swing_low": 33.75,
+      "rsi": 53.7,
+      "rsi_label": "Neutre",
+      "dist_ma50": -5.8,
+      "ma50_label": "En-dessous",
+      "supports": [
+        {
+          "price": 36.22,
+          "dist_pct": -0.9,
+          "strength": 1
+        },
+        {
+          "price": 35.66,
+          "dist_pct": -2.4,
+          "strength": 1
+        },
+        {
+          "price": 35.07,
+          "dist_pct": -4.0,
+          "strength": 2
+        },
+        {
+          "price": 34.61,
+          "dist_pct": -5.3,
           "strength": 2
         }
       ],
       "resistances": [
         {
-          "price": 36.73,
-          "dist_pct": 0.2,
+          "price": 36.83,
+          "dist_pct": 0.8,
           "strength": 3
         },
         {
-          "price": 37.2,
-          "dist_pct": 1.5,
+          "price": 37.44,
+          "dist_pct": 2.5,
+          "strength": 1
+        },
+        {
+          "price": 37.98,
+          "dist_pct": 3.9,
           "strength": 2
         },
         {
-          "price": 37.95,
-          "dist_pct": 3.5,
+          "price": 38.73,
+          "dist_pct": 6.0,
           "strength": 3
-        },
-        {
-          "price": 38.69,
-          "dist_pct": 5.5,
-          "strength": 4
         }
       ]
     },
     "AXON": {
-      "price": 433.06,
-      "date": "30/12/2026",
-      "score": 57,
-      "verdict": "SIGNAL CORRECT",
-      "verdict_text": "Conditions acceptables",
+      "price": 423.08,
+      "date": "31/12/2026",
+      "score": 49,
+      "verdict": "SIGNAL FAIBLE",
+      "verdict_text": "Peu de catalyseurs pour un rebond",
       "trend": "Hausse",
       "swing_high": 651.61,
       "swing_low": 289.69,
-      "rsi": 58.1,
-      "rsi_label": "Neutre",
-      "dist_ma50": 14.3,
+      "rsi": 64.7,
+      "rsi_label": "Haut",
+      "dist_ma50": 11.5,
       "ma50_label": "Bien au-dessus",
       "supports": [
         {
-          "price": 424.93,
-          "dist_pct": -1.9,
-          "strength": 5
-        },
-        {
-          "price": 412.17,
-          "dist_pct": -4.8,
+          "price": 414.75,
+          "dist_pct": -2.0,
           "strength": 1
         },
         {
-          "price": 406.26,
-          "dist_pct": -6.2,
+          "price": 409.13,
+          "dist_pct": -3.3,
+          "strength": 4
+        },
+        {
+          "price": 399.32,
+          "dist_pct": -5.6,
           "strength": 2
         },
         {
-          "price": 400.55,
-          "dist_pct": -7.5,
-          "strength": 3
+          "price": 393.97,
+          "dist_pct": -6.9,
+          "strength": 1
         }
       ],
       "resistances": [
         {
-          "price": 434.16,
-          "dist_pct": 0.3,
+          "price": 424.84,
+          "dist_pct": 0.4,
+          "strength": 5
+        },
+        {
+          "price": 431.7,
+          "dist_pct": 2.0,
           "strength": 1
         },
         {
-          "price": 439.17,
-          "dist_pct": 1.4,
+          "price": 438.72,
+          "dist_pct": 3.7,
           "strength": 3
         },
         {
-          "price": 445.22,
-          "dist_pct": 2.8,
-          "strength": 2
-        },
-        {
-          "price": 450.8,
-          "dist_pct": 4.1,
-          "strength": 3
+          "price": 443.61,
+          "dist_pct": 4.9,
+          "strength": 1
         }
       ]
     },
     "BSX": {
-      "price": 45.33,
-      "date": "30/12/2026",
-      "score": 57,
+      "price": 45.9,
+      "date": "31/12/2026",
+      "score": 62,
       "verdict": "SIGNAL CORRECT",
       "verdict_text": "Conditions acceptables",
       "trend": "Hausse",
       "swing_high": 52.99,
       "swing_low": 39.57,
-      "rsi": 58.5,
-      "rsi_label": "Neutre",
-      "dist_ma50": 1.8,
+      "rsi": 69.8,
+      "rsi_label": "Haut",
+      "dist_ma50": 3.1,
       "ma50_label": "Au-dessus",
       "supports": [
         {
-          "price": 44.94,
-          "dist_pct": -0.9,
+          "price": 45.31,
+          "dist_pct": -1.3,
           "strength": 5
         },
         {
-          "price": 43.64,
-          "dist_pct": -3.7,
+          "price": 44.55,
+          "dist_pct": -2.9,
+          "strength": 3
+        },
+        {
+          "price": 43.81,
+          "dist_pct": -4.6,
+          "strength": 1
+        },
+        {
+          "price": 43.07,
+          "dist_pct": -6.2,
           "strength": 2
-        },
-        {
-          "price": 42.84,
-          "dist_pct": -5.5,
-          "strength": 1
-        },
-        {
-          "price": 42.17,
-          "dist_pct": -7.0,
-          "strength": 1
         }
       ],
       "resistances": [
         {
-          "price": 45.71,
-          "dist_pct": 0.8,
-          "strength": 2
-        },
-        {
-          "price": 46.67,
-          "dist_pct": 3.0,
+          "price": 46.5,
+          "dist_pct": 1.3,
           "strength": 3
         },
         {
-          "price": 47.38,
-          "dist_pct": 4.5,
-          "strength": 1
+          "price": 47.28,
+          "dist_pct": 3.0,
+          "strength": 2
         },
         {
           "price": 47.94,
-          "dist_pct": 5.8,
+          "dist_pct": 4.4,
+          "strength": 2
+        },
+        {
+          "price": 49.39,
+          "dist_pct": 7.6,
           "strength": 2
         }
       ]
     },
     "CAT": {
-      "price": 574.12,
-      "date": "30/12/2026",
-      "score": 57,
-      "verdict": "SIGNAL CORRECT",
-      "verdict_text": "Conditions acceptables",
+      "price": 567.74,
+      "date": "31/12/2026",
+      "score": 49,
+      "verdict": "SIGNAL FAIBLE",
+      "verdict_text": "Peu de catalyseurs pour un rebond",
       "trend": "Baisse",
       "swing_high": 960.56,
       "swing_low": 508.11,
-      "rsi": 49.7,
-      "rsi_label": "Neutre",
-      "dist_ma50": -3.1,
+      "rsi": 68.5,
+      "rsi_label": "Haut",
+      "dist_ma50": -3.7,
       "ma50_label": "En-dessous",
       "supports": [
         {
-          "price": 567.56,
-          "dist_pct": -1.1,
-          "strength": 4
+          "price": 560.61,
+          "dist_pct": -1.3,
+          "strength": 1
         },
         {
-          "price": 548.36,
-          "dist_pct": -4.5,
-          "strength": 4
-        },
-        {
-          "price": 526.0,
-          "dist_pct": -8.4,
+          "price": 549.92,
+          "dist_pct": -3.1,
           "strength": 3
         },
         {
-          "price": 509.28,
-          "dist_pct": -11.3,
-          "strength": 2
+          "price": 542.31,
+          "dist_pct": -4.5,
+          "strength": 1
+        },
+        {
+          "price": 525.98,
+          "dist_pct": -7.4,
+          "strength": 3
         }
       ],
       "resistances": [
         {
-          "price": 575.19,
-          "dist_pct": 0.2,
-          "strength": 2
+          "price": 570.15,
+          "dist_pct": 0.4,
+          "strength": 4
         },
         {
-          "price": 582.38,
-          "dist_pct": 1.4,
+          "price": 582.95,
+          "dist_pct": 2.7,
           "strength": 1
         },
         {
-          "price": 593.07,
-          "dist_pct": 3.3,
-          "strength": 3
+          "price": 591.17,
+          "dist_pct": 4.1,
+          "strength": 2
         },
         {
           "price": 600.05,
-          "dist_pct": 4.5,
+          "dist_pct": 5.7,
           "strength": 2
         }
       ]
     },
     "COIN": {
-      "price": 93.3,
-      "date": "30/12/2026",
-      "score": 69,
-      "verdict": "BON SIGNAL",
-      "verdict_text": "Bonne configuration pour un rebond",
+      "price": 94.46,
+      "date": "31/12/2026",
+      "score": 47,
+      "verdict": "SIGNAL FAIBLE",
+      "verdict_text": "Peu de catalyseurs pour un rebond",
       "trend": "Baisse",
       "swing_high": 208.33,
       "swing_low": 84.7,
-      "rsi": 34.1,
-      "rsi_label": "Bas",
-      "dist_ma50": -21.8,
+      "rsi": 42.1,
+      "rsi_label": "Neutre",
+      "dist_ma50": -19.8,
       "ma50_label": "Bien en-dessous",
       "supports": [
         {
-          "price": 91.65,
-          "dist_pct": -1.8,
-          "strength": 1
+          "price": 91.97,
+          "dist_pct": -2.6,
+          "strength": 2
         },
         {
-          "price": 90.44,
-          "dist_pct": -3.1,
+          "price": 90.14,
+          "dist_pct": -4.6,
           "strength": 3
         },
         {
-          "price": 88.71,
-          "dist_pct": -4.9,
-          "strength": 1
+          "price": 86.95,
+          "dist_pct": -8.0,
+          "strength": 2
         },
         {
-          "price": 86.6,
-          "dist_pct": -7.2,
-          "strength": 2
+          "price": 84.7,
+          "dist_pct": -10.3,
+          "strength": 1
         }
       ],
       "resistances": [
         {
-          "price": 94.83,
-          "dist_pct": 1.6,
+          "price": 95.19,
+          "dist_pct": 0.8,
           "strength": 2
         },
         {
-          "price": 97.0,
-          "dist_pct": 4.0,
-          "strength": 3
+          "price": 96.28,
+          "dist_pct": 1.9,
+          "strength": 2
         },
         {
-          "price": 98.42,
-          "dist_pct": 5.5,
-          "strength": 1
+          "price": 98.05,
+          "dist_pct": 3.8,
+          "strength": 2
         },
         {
-          "price": 100.37,
-          "dist_pct": 7.6,
-          "strength": 3
+          "price": 99.86,
+          "dist_pct": 5.7,
+          "strength": 2
         }
       ]
     },
     "CRM": {
-      "price": 152.95,
-      "date": "30/12/2026",
+      "price": 152.53,
+      "date": "31/12/2026",
       "score": 81,
       "verdict": "SIGNAL FORT",
       "verdict_text": "Conditions ideales pour un rebond",
       "trend": "Baisse",
       "swing_high": 267.05,
-      "swing_low": 152.72,
-      "rsi": 18.1,
+      "swing_low": 150.11,
+      "rsi": 21.2,
       "rsi_label": "Survente",
-      "dist_ma50": -21.8,
+      "dist_ma50": -21.3,
       "ma50_label": "Bien en-dessous",
       "supports": [
         {
-          "price": 149.98,
-          "dist_pct": -1.9,
+          "price": 149.89,
+          "dist_pct": -1.7,
           "strength": 2
         },
         {
           "price": 145.65,
-          "dist_pct": -4.8,
+          "dist_pct": -4.5,
           "strength": 1
         },
         {
-          "price": 140.81,
-          "dist_pct": -7.9,
-          "strength": 3
+          "price": 144.19,
+          "dist_pct": -5.5,
+          "strength": 1
         },
         {
-          "price": 130.0,
-          "dist_pct": -15.0,
+          "price": 142.19,
+          "dist_pct": -6.8,
           "strength": 1
         }
       ],
       "resistances": [
         {
-          "price": 154.04,
-          "dist_pct": 0.7,
-          "strength": 3
-        },
-        {
-          "price": 157.12,
-          "dist_pct": 2.7,
+          "price": 152.71,
+          "dist_pct": 0.1,
           "strength": 2
         },
         {
-          "price": 160.34,
-          "dist_pct": 4.8,
+          "price": 154.6,
+          "dist_pct": 1.4,
           "strength": 2
         },
         {
-          "price": 163.21,
-          "dist_pct": 6.7,
-          "strength": 3
+          "price": 157.04,
+          "dist_pct": 3.0,
+          "strength": 2
+        },
+        {
+          "price": 160.0,
+          "dist_pct": 4.9,
+          "strength": 1
         }
       ]
     },
     "CSGP": {
-      "price": 30.96,
-      "date": "30/12/2026",
-      "score": 59,
+      "price": 30.91,
+      "date": "31/12/2026",
+      "score": 54,
       "verdict": "SIGNAL CORRECT",
       "verdict_text": "Conditions acceptables",
       "trend": "Baisse",
       "swing_high": 35.63,
       "swing_low": 25.89,
-      "rsi": 38.5,
-      "rsi_label": "Bas",
+      "rsi": 43.9,
+      "rsi_label": "Neutre",
       "dist_ma50": -2.4,
       "ma50_label": "En-dessous",
       "supports": [
         {
-          "price": 30.67,
-          "dist_pct": -0.9,
+          "price": 30.6,
+          "dist_pct": -1.0,
           "strength": 1
         },
         {
-          "price": 30.29,
-          "dist_pct": -2.2,
+          "price": 29.99,
+          "dist_pct": -3.0,
+          "strength": 4
+        },
+        {
+          "price": 29.31,
+          "dist_pct": -5.2,
           "strength": 2
         },
         {
-          "price": 29.89,
-          "dist_pct": -3.5,
-          "strength": 2
-        },
-        {
-          "price": 29.32,
-          "dist_pct": -5.3,
+          "price": 28.7,
+          "dist_pct": -7.1,
           "strength": 3
         }
       ],
       "resistances": [
         {
           "price": 31.27,
-          "dist_pct": 1.0,
+          "dist_pct": 1.2,
           "strength": 4
         },
         {
-          "price": 31.99,
-          "dist_pct": 3.3,
-          "strength": 5
+          "price": 31.83,
+          "dist_pct": 3.0,
+          "strength": 3
         },
         {
-          "price": 32.38,
-          "dist_pct": 4.6,
-          "strength": 2
+          "price": 32.25,
+          "dist_pct": 4.3,
+          "strength": 3
         },
         {
           "price": 32.79,
-          "dist_pct": 5.9,
+          "dist_pct": 6.1,
           "strength": 1
         }
       ]
     },
     "DELL": {
-      "price": 359.36,
-      "date": "30/12/2026",
-      "score": 62,
+      "price": 357.6,
+      "date": "31/12/2026",
+      "score": 51,
       "verdict": "SIGNAL CORRECT",
       "verdict_text": "Conditions acceptables",
-      "trend": "Hausse",
+      "trend": "Baisse",
       "swing_high": 594.69,
       "swing_low": 265.0,
-      "rsi": 51.7,
-      "rsi_label": "Neutre",
-      "dist_ma50": -1.1,
+      "rsi": 60.3,
+      "rsi_label": "Haut",
+      "dist_ma50": -1.0,
       "ma50_label": "En-dessous",
       "supports": [
         {
-          "price": 359.06,
-          "dist_pct": -0.1,
-          "strength": 2
-        },
-        {
-          "price": 352.38,
-          "dist_pct": -1.9,
-          "strength": 3
-        },
-        {
-          "price": 345.61,
-          "dist_pct": -3.8,
-          "strength": 4
-        },
-        {
-          "price": 328.43,
-          "dist_pct": -8.6,
-          "strength": 1
-        }
-      ],
-      "resistances": [
-        {
-          "price": 365.54,
-          "dist_pct": 1.7,
-          "strength": 3
-        },
-        {
-          "price": 373.85,
-          "dist_pct": 4.0,
-          "strength": 4
-        },
-        {
-          "price": 378.65,
-          "dist_pct": 5.4,
-          "strength": 2
-        },
-        {
-          "price": 389.83,
-          "dist_pct": 8.5,
-          "strength": 3
-        }
-      ]
-    },
-    "FICO": {
-      "price": 604.73,
-      "date": "30/12/2026",
-      "score": 54,
-      "verdict": "SIGNAL CORRECT",
-      "verdict_text": "Conditions acceptables",
-      "trend": "Baisse",
-      "swing_high": 1410.17,
-      "swing_low": 586.05,
-      "rsi": 41.0,
-      "rsi_label": "Neutre",
-      "dist_ma50": -11.9,
-      "ma50_label": "Bien en-dessous",
-      "supports": [
-        {
-          "price": 597.39,
+          "price": 353.19,
           "dist_pct": -1.2,
-          "strength": 3
-        },
-        {
-          "price": 589.03,
-          "dist_pct": -2.6,
-          "strength": 3
-        },
-        {
-          "price": 556.21,
-          "dist_pct": -8.0,
-          "strength": 1
-        },
-        {
-          "price": 550.0,
-          "dist_pct": -9.1,
-          "strength": 1
-        }
-      ],
-      "resistances": [
-        {
-          "price": 605.97,
-          "dist_pct": 0.2,
-          "strength": 1
-        },
-        {
-          "price": 612.82,
-          "dist_pct": 1.3,
-          "strength": 1
-        },
-        {
-          "price": 623.16,
-          "dist_pct": 3.0,
           "strength": 2
         },
         {
-          "price": 637.6,
-          "dist_pct": 5.4,
-          "strength": 3
-        }
-      ]
-    },
-    "FIS": {
-      "price": 23.96,
-      "date": "30/12/2026",
-      "score": 54,
-      "verdict": "SIGNAL CORRECT",
-      "verdict_text": "Conditions acceptables",
-      "trend": "Baisse",
-      "swing_high": 45.57,
-      "swing_low": 22.41,
-      "rsi": 47.7,
-      "rsi_label": "Neutre",
-      "dist_ma50": -15.2,
-      "ma50_label": "Bien en-dessous",
-      "supports": [
-        {
-          "price": 23.6,
-          "dist_pct": -1.5,
-          "strength": 1
-        },
-        {
-          "price": 23.24,
-          "dist_pct": -3.0,
-          "strength": 1
-        },
-        {
-          "price": 22.36,
-          "dist_pct": -6.7,
+          "price": 348.89,
+          "dist_pct": -2.4,
           "strength": 3
         },
         {
-          "price": 21.89,
-          "dist_pct": -8.6,
-          "strength": 1
-        }
-      ],
-      "resistances": [
-        {
-          "price": 24.42,
-          "dist_pct": 1.9,
-          "strength": 4
-        },
-        {
-          "price": 25.09,
-          "dist_pct": 4.7,
-          "strength": 4
-        },
-        {
-          "price": 25.58,
-          "dist_pct": 6.8,
-          "strength": 1
-        },
-        {
-          "price": 26.53,
-          "dist_pct": 10.7,
-          "strength": 1
-        }
-      ]
-    },
-    "FIX": {
-      "price": 1174.53,
-      "date": "30/12/2026",
-      "score": 68,
-      "verdict": "BON SIGNAL",
-      "verdict_text": "Bonne configuration pour un rebond",
-      "trend": "Baisse",
-      "swing_high": 1882.08,
-      "swing_low": 944.2,
-      "rsi": 52.1,
-      "rsi_label": "Neutre",
-      "dist_ma50": 0.3,
-      "ma50_label": "Au-dessus",
-      "supports": [
-        {
-          "price": 1168.17,
-          "dist_pct": -0.5,
-          "strength": 5
-        },
-        {
-          "price": 1140.96,
-          "dist_pct": -2.9,
-          "strength": 1
-        },
-        {
-          "price": 1110.15,
-          "dist_pct": -5.5,
-          "strength": 1
-        },
-        {
-          "price": 1097.43,
-          "dist_pct": -6.6,
-          "strength": 3
-        }
-      ],
-      "resistances": [
-        {
-          "price": 1193.67,
-          "dist_pct": 1.6,
+          "price": 344.17,
+          "dist_pct": -3.8,
           "strength": 3
         },
         {
-          "price": 1210.53,
-          "dist_pct": 3.1,
-          "strength": 2
-        },
-        {
-          "price": 1223.32,
-          "dist_pct": 4.2,
-          "strength": 2
-        },
-        {
-          "price": 1249.1,
-          "dist_pct": 6.3,
-          "strength": 1
-        }
-      ]
-    },
-    "HOOD": {
-      "price": 70.28,
-      "date": "30/12/2026",
-      "score": 59,
-      "verdict": "SIGNAL CORRECT",
-      "verdict_text": "Conditions acceptables",
-      "trend": "Baisse",
-      "swing_high": 126.74,
-      "swing_low": 61.26,
-      "rsi": 43.1,
-      "rsi_label": "Neutre",
-      "dist_ma50": -8.7,
-      "ma50_label": "En-dessous",
-      "supports": [
-        {
-          "price": 69.87,
-          "dist_pct": -0.6,
-          "strength": 2
-        },
-        {
-          "price": 68.95,
-          "dist_pct": -1.9,
-          "strength": 2
-        },
-        {
-          "price": 67.42,
-          "dist_pct": -4.1,
-          "strength": 1
-        },
-        {
-          "price": 65.3,
+          "price": 332.04,
           "dist_pct": -7.1,
           "strength": 1
         }
       ],
       "resistances": [
         {
-          "price": 71.21,
-          "dist_pct": 1.3,
+          "price": 359.08,
+          "dist_pct": 0.4,
           "strength": 3
         },
         {
-          "price": 72.72,
-          "dist_pct": 3.5,
-          "strength": 4
-        },
-        {
-          "price": 74.5,
-          "dist_pct": 6.0,
+          "price": 363.24,
+          "dist_pct": 1.6,
           "strength": 1
         },
         {
-          "price": 75.71,
-          "dist_pct": 7.7,
+          "price": 367.96,
+          "dist_pct": 2.9,
+          "strength": 2
+        },
+        {
+          "price": 374.25,
+          "dist_pct": 4.7,
+          "strength": 4
+        }
+      ]
+    },
+    "FICO": {
+      "price": 599.32,
+      "date": "31/12/2026",
+      "score": 54,
+      "verdict": "SIGNAL CORRECT",
+      "verdict_text": "Conditions acceptables",
+      "trend": "Baisse",
+      "swing_high": 1410.17,
+      "swing_low": 586.05,
+      "rsi": 43.8,
+      "rsi_label": "Neutre",
+      "dist_ma50": -12.2,
+      "ma50_label": "Bien en-dessous",
+      "supports": [
+        {
+          "price": 592.8,
+          "dist_pct": -1.1,
+          "strength": 3
+        },
+        {
+          "price": 584.01,
+          "dist_pct": -2.6,
+          "strength": 2
+        },
+        {
+          "price": 556.06,
+          "dist_pct": -7.2,
+          "strength": 1
+        },
+        {
+          "price": 550.0,
+          "dist_pct": -8.2,
+          "strength": 1
+        }
+      ],
+      "resistances": [
+        {
+          "price": 599.59,
+          "dist_pct": 0.0,
+          "strength": 2
+        },
+        {
+          "price": 606.91,
+          "dist_pct": 1.3,
+          "strength": 2
+        },
+        {
+          "price": 616.4,
+          "dist_pct": 2.8,
+          "strength": 1
+        },
+        {
+          "price": 624.87,
+          "dist_pct": 4.3,
+          "strength": 2
+        }
+      ]
+    },
+    "FIS": {
+      "price": 23.98,
+      "date": "31/12/2026",
+      "score": 54,
+      "verdict": "SIGNAL CORRECT",
+      "verdict_text": "Conditions acceptables",
+      "trend": "Baisse",
+      "swing_high": 45.57,
+      "swing_low": 22.41,
+      "rsi": 62.4,
+      "rsi_label": "Haut",
+      "dist_ma50": -14.4,
+      "ma50_label": "Bien en-dessous",
+      "supports": [
+        {
+          "price": 23.8,
+          "dist_pct": -0.8,
+          "strength": 1
+        },
+        {
+          "price": 23.48,
+          "dist_pct": -2.1,
+          "strength": 1
+        },
+        {
+          "price": 22.83,
+          "dist_pct": -4.8,
+          "strength": 1
+        },
+        {
+          "price": 22.4,
+          "dist_pct": -6.6,
+          "strength": 3
+        }
+      ],
+      "resistances": [
+        {
+          "price": 24.23,
+          "dist_pct": 1.0,
+          "strength": 3
+        },
+        {
+          "price": 24.54,
+          "dist_pct": 2.3,
+          "strength": 2
+        },
+        {
+          "price": 25.01,
+          "dist_pct": 4.3,
+          "strength": 3
+        },
+        {
+          "price": 26.2,
+          "dist_pct": 9.3,
+          "strength": 1
+        }
+      ]
+    },
+    "FIX": {
+      "price": 1153.66,
+      "date": "31/12/2026",
+      "score": 49,
+      "verdict": "SIGNAL FAIBLE",
+      "verdict_text": "Peu de catalyseurs pour un rebond",
+      "trend": "Baisse",
+      "swing_high": 1882.08,
+      "swing_low": 944.2,
+      "rsi": 63.1,
+      "rsi_label": "Haut",
+      "dist_ma50": -1.1,
+      "ma50_label": "En-dessous",
+      "supports": [
+        {
+          "price": 1136.72,
+          "dist_pct": -1.5,
+          "strength": 1
+        },
+        {
+          "price": 1102.81,
+          "dist_pct": -4.4,
+          "strength": 4
+        },
+        {
+          "price": 1070.92,
+          "dist_pct": -7.2,
+          "strength": 2
+        },
+        {
+          "price": 1041.08,
+          "dist_pct": -9.8,
+          "strength": 1
+        }
+      ],
+      "resistances": [
+        {
+          "price": 1163.13,
+          "dist_pct": 0.8,
+          "strength": 5
+        },
+        {
+          "price": 1191.68,
+          "dist_pct": 3.3,
+          "strength": 3
+        },
+        {
+          "price": 1220.04,
+          "dist_pct": 5.8,
+          "strength": 2
+        },
+        {
+          "price": 1253.97,
+          "dist_pct": 8.7,
+          "strength": 2
+        }
+      ]
+    },
+    "HOOD": {
+      "price": 69.96,
+      "date": "31/12/2026",
+      "score": 51,
+      "verdict": "SIGNAL CORRECT",
+      "verdict_text": "Conditions acceptables",
+      "trend": "Baisse",
+      "swing_high": 126.74,
+      "swing_low": 61.26,
+      "rsi": 51.5,
+      "rsi_label": "Neutre",
+      "dist_ma50": -8.5,
+      "ma50_label": "En-dessous",
+      "supports": [
+        {
+          "price": 68.84,
+          "dist_pct": -1.6,
+          "strength": 2
+        },
+        {
+          "price": 67.29,
+          "dist_pct": -3.8,
+          "strength": 1
+        },
+        {
+          "price": 65.3,
+          "dist_pct": -6.7,
+          "strength": 1
+        },
+        {
+          "price": 63.48,
+          "dist_pct": -9.3,
+          "strength": 2
+        }
+      ],
+      "resistances": [
+        {
+          "price": 70.07,
+          "dist_pct": 0.2,
+          "strength": 3
+        },
+        {
+          "price": 71.07,
+          "dist_pct": 1.6,
+          "strength": 2
+        },
+        {
+          "price": 72.03,
+          "dist_pct": 3.0,
+          "strength": 2
+        },
+        {
+          "price": 73.21,
+          "dist_pct": 4.6,
           "strength": 3
         }
       ]
     },
     "INTC": {
-      "price": 56.57,
-      "date": "30/12/2026",
-      "score": 49,
-      "verdict": "SIGNAL FAIBLE",
-      "verdict_text": "Peu de catalyseurs pour un rebond",
-      "trend": "Baisse",
-      "swing_high": 127.44,
-      "swing_low": 49.16,
-      "rsi": 48.0,
-      "rsi_label": "Neutre",
-      "dist_ma50": -9.9,
-      "ma50_label": "En-dessous",
-      "supports": [
-        {
-          "price": 55.79,
-          "dist_pct": -1.4,
-          "strength": 1
-        },
-        {
-          "price": 54.73,
-          "dist_pct": -3.3,
-          "strength": 3
-        },
-        {
-          "price": 52.24,
-          "dist_pct": -7.7,
-          "strength": 1
-        },
-        {
-          "price": 51.24,
-          "dist_pct": -9.4,
-          "strength": 3
-        }
-      ],
-      "resistances": [
-        {
-          "price": 56.87,
-          "dist_pct": 0.5,
-          "strength": 3
-        },
-        {
-          "price": 57.75,
-          "dist_pct": 2.1,
-          "strength": 2
-        },
-        {
-          "price": 59.01,
-          "dist_pct": 4.3,
-          "strength": 3
-        },
-        {
-          "price": 59.87,
-          "dist_pct": 5.8,
-          "strength": 2
-        }
-      ]
-    },
-    "INTU": {
-      "price": 275.7,
-      "date": "30/12/2026",
-      "score": 59,
-      "verdict": "SIGNAL CORRECT",
-      "verdict_text": "Conditions acceptables",
-      "trend": "Baisse",
-      "swing_high": 371.25,
-      "swing_low": 261.1,
-      "rsi": 39.2,
-      "rsi_label": "Bas",
-      "dist_ma50": -9.5,
-      "ma50_label": "En-dessous",
-      "supports": [
-        {
-          "price": 271.69,
-          "dist_pct": -1.5,
-          "strength": 3
-        },
-        {
-          "price": 266.79,
-          "dist_pct": -3.2,
-          "strength": 1
-        },
-        {
-          "price": 261.87,
-          "dist_pct": -5.0,
-          "strength": 2
-        },
-        {
-          "price": 250.28,
-          "dist_pct": -9.2,
-          "strength": 2
-        }
-      ],
-      "resistances": [
-        {
-          "price": 276.79,
-          "dist_pct": 0.4,
-          "strength": 4
-        },
-        {
-          "price": 280.67,
-          "dist_pct": 1.8,
-          "strength": 2
-        },
-        {
-          "price": 285.19,
-          "dist_pct": 3.4,
-          "strength": 2
-        },
-        {
-          "price": 289.6,
-          "dist_pct": 5.0,
-          "strength": 2
-        }
-      ]
-    },
-    "LEN": {
-      "price": 60.63,
-      "date": "30/12/2026",
-      "score": 81,
-      "verdict": "SIGNAL FORT",
-      "verdict_text": "Conditions ideales pour un rebond",
-      "trend": "Baisse",
-      "swing_high": 95.22,
-      "swing_low": 60.52,
-      "rsi": 6.7,
-      "rsi_label": "Survente",
-      "dist_ma50": -23.3,
-      "ma50_label": "Bien en-dessous",
-      "supports": [
-        {
-          "price": 59.83,
-          "dist_pct": -1.3,
-          "strength": 2
-        },
-        {
-          "price": 58.67,
-          "dist_pct": -3.2,
-          "strength": 1
-        },
-        {
-          "price": 56.25,
-          "dist_pct": -7.2,
-          "strength": 1
-        },
-        {
-          "price": 54.86,
-          "dist_pct": -9.5,
-          "strength": 1
-        }
-      ],
-      "resistances": [
-        {
-          "price": 60.63,
-          "dist_pct": -0.0,
-          "strength": 1
-        },
-        {
-          "price": 61.38,
-          "dist_pct": 1.2,
-          "strength": 2
-        },
-        {
-          "price": 62.48,
-          "dist_pct": 3.1,
-          "strength": 1
-        },
-        {
-          "price": 63.63,
-          "dist_pct": 4.9,
-          "strength": 1
-        }
-      ]
-    },
-    "LII": {
-      "price": 343.95,
-      "date": "30/12/2026",
-      "score": 74,
-      "verdict": "BON SIGNAL",
-      "verdict_text": "Bonne configuration pour un rebond",
-      "trend": "Baisse",
-      "swing_high": 562.82,
-      "swing_low": 322.0,
-      "rsi": 29.2,
-      "rsi_label": "Survente",
-      "dist_ma50": -2.3,
-      "ma50_label": "En-dessous",
-      "supports": [
-        {
-          "price": 338.99,
-          "dist_pct": -1.4,
-          "strength": 3
-        },
-        {
-          "price": 332.18,
-          "dist_pct": -3.4,
-          "strength": 1
-        },
-        {
-          "price": 328.07,
-          "dist_pct": -4.6,
-          "strength": 2
-        },
-        {
-          "price": 323.5,
-          "dist_pct": -5.9,
-          "strength": 2
-        }
-      ],
-      "resistances": [
-        {
-          "price": 349.64,
-          "dist_pct": 1.7,
-          "strength": 5
-        },
-        {
-          "price": 356.17,
-          "dist_pct": 3.6,
-          "strength": 5
-        },
-        {
-          "price": 364.79,
-          "dist_pct": 6.1,
-          "strength": 1
-        },
-        {
-          "price": 370.31,
-          "dist_pct": 7.7,
-          "strength": 1
-        }
-      ]
-    },
-    "LITE": {
-      "price": 620.41,
-      "date": "30/12/2026",
+      "price": 55.52,
+      "date": "31/12/2026",
       "score": 54,
       "verdict": "SIGNAL CORRECT",
       "verdict_text": "Conditions acceptables",
-      "trend": "Hausse",
-      "swing_high": 1143.0,
-      "swing_low": 430.24,
-      "rsi": 56.7,
+      "trend": "Baisse",
+      "swing_high": 127.44,
+      "swing_low": 49.16,
+      "rsi": 55.3,
       "rsi_label": "Neutre",
-      "dist_ma50": -2.1,
-      "ma50_label": "En-dessous",
+      "dist_ma50": -10.6,
+      "ma50_label": "Bien en-dessous",
       "supports": [
         {
-          "price": 612.47,
-          "dist_pct": -1.3,
+          "price": 54.61,
+          "dist_pct": -1.6,
           "strength": 3
         },
         {
-          "price": 600.56,
-          "dist_pct": -3.2,
+          "price": 53.71,
+          "dist_pct": -3.3,
+          "strength": 1
+        },
+        {
+          "price": 51.14,
+          "dist_pct": -7.9,
           "strength": 4
         },
         {
-          "price": 574.31,
-          "dist_pct": -7.4,
-          "strength": 2
-        },
-        {
-          "price": 558.9,
+          "price": 50.0,
           "dist_pct": -9.9,
           "strength": 1
         }
       ],
       "resistances": [
         {
-          "price": 622.17,
+          "price": 55.69,
           "dist_pct": 0.3,
+          "strength": 1
+        },
+        {
+          "price": 56.58,
+          "dist_pct": 1.9,
           "strength": 3
         },
         {
-          "price": 632.38,
-          "dist_pct": 1.9,
+          "price": 57.6,
+          "dist_pct": 3.7,
           "strength": 2
         },
         {
-          "price": 642.04,
-          "dist_pct": 3.5,
+          "price": 58.62,
+          "dist_pct": 5.6,
+          "strength": 2
+        }
+      ]
+    },
+    "INTU": {
+      "price": 274.99,
+      "date": "31/12/2026",
+      "score": 59,
+      "verdict": "SIGNAL CORRECT",
+      "verdict_text": "Conditions acceptables",
+      "trend": "Hausse",
+      "swing_high": 371.25,
+      "swing_low": 261.1,
+      "rsi": 44.0,
+      "rsi_label": "Neutre",
+      "dist_ma50": -9.4,
+      "ma50_label": "En-dessous",
+      "supports": [
+        {
+          "price": 273.28,
+          "dist_pct": -0.6,
+          "strength": 3
+        },
+        {
+          "price": 268.14,
+          "dist_pct": -2.5,
+          "strength": 3
+        },
+        {
+          "price": 261.74,
+          "dist_pct": -4.8,
+          "strength": 1
+        },
+        {
+          "price": 258.46,
+          "dist_pct": -6.0,
+          "strength": 1
+        }
+      ],
+      "resistances": [
+        {
+          "price": 277.38,
+          "dist_pct": 0.9,
+          "strength": 3
+        },
+        {
+          "price": 280.64,
+          "dist_pct": 2.1,
           "strength": 2
         },
         {
-          "price": 652.02,
-          "dist_pct": 5.1,
+          "price": 284.39,
+          "dist_pct": 3.4,
+          "strength": 2
+        },
+        {
+          "price": 289.6,
+          "dist_pct": 5.3,
+          "strength": 2
+        }
+      ]
+    },
+    "LEN": {
+      "price": 60.54,
+      "date": "31/12/2026",
+      "score": 89,
+      "verdict": "SIGNAL FORT",
+      "verdict_text": "Conditions ideales pour un rebond",
+      "trend": "Baisse",
+      "swing_high": 95.22,
+      "swing_low": 59.73,
+      "rsi": 7.9,
+      "rsi_label": "Survente",
+      "dist_ma50": -23.0,
+      "ma50_label": "Bien en-dessous",
+      "supports": [
+        {
+          "price": 60.2,
+          "dist_pct": -0.6,
+          "strength": 3
+        },
+        {
+          "price": 59.34,
+          "dist_pct": -2.0,
+          "strength": 1
+        },
+        {
+          "price": 57.75,
+          "dist_pct": -4.6,
+          "strength": 1
+        },
+        {
+          "price": 55.33,
+          "dist_pct": -8.6,
+          "strength": 1
+        }
+      ],
+      "resistances": [
+        {
+          "price": 61.17,
+          "dist_pct": 1.0,
+          "strength": 2
+        },
+        {
+          "price": 61.92,
+          "dist_pct": 2.3,
+          "strength": 1
+        },
+        {
+          "price": 63.54,
+          "dist_pct": 5.0,
+          "strength": 1
+        },
+        {
+          "price": 65.95,
+          "dist_pct": 8.9,
+          "strength": 1
+        }
+      ]
+    },
+    "LII": {
+      "price": 332.64,
+      "date": "31/12/2026",
+      "score": 64,
+      "verdict": "SIGNAL CORRECT",
+      "verdict_text": "Conditions acceptables",
+      "trend": "Baisse",
+      "swing_high": 560.59,
+      "swing_low": 320.73,
+      "rsi": 31.7,
+      "rsi_label": "Bas",
+      "dist_ma50": -4.9,
+      "ma50_label": "En-dessous",
+      "supports": [
+        {
+          "price": 326.14,
+          "dist_pct": -2.0,
+          "strength": 3
+        },
+        {
+          "price": 320.32,
+          "dist_pct": -3.7,
+          "strength": 2
+        },
+        {
+          "price": 300.32,
+          "dist_pct": -9.7,
+          "strength": 2
+        },
+        {
+          "price": 275.0,
+          "dist_pct": -17.3,
+          "strength": 1
+        }
+      ],
+      "resistances": [
+        {
+          "price": 333.45,
+          "dist_pct": 0.2,
+          "strength": 4
+        },
+        {
+          "price": 339.2,
+          "dist_pct": 2.0,
+          "strength": 1
+        },
+        {
+          "price": 348.3,
+          "dist_pct": 4.7,
+          "strength": 5
+        },
+        {
+          "price": 352.24,
+          "dist_pct": 5.9,
           "strength": 3
         }
       ]
     },
-    "LRCX": {
-      "price": 175.84,
-      "date": "30/12/2026",
-      "score": 49,
-      "verdict": "SIGNAL FAIBLE",
-      "verdict_text": "Peu de catalyseurs pour un rebond",
+    "LITE": {
+      "price": 605.44,
+      "date": "31/12/2026",
+      "score": 54,
+      "verdict": "SIGNAL CORRECT",
+      "verdict_text": "Conditions acceptables",
       "trend": "Baisse",
-      "swing_high": 356.3,
-      "swing_low": 171.21,
-      "rsi": 41.8,
+      "swing_high": 1143.0,
+      "swing_low": 430.24,
+      "rsi": 60.0,
       "rsi_label": "Neutre",
-      "dist_ma50": -15.1,
-      "ma50_label": "Bien en-dessous",
+      "dist_ma50": -3.8,
+      "ma50_label": "En-dessous",
       "supports": [
         {
-          "price": 172.99,
-          "dist_pct": -1.6,
+          "price": 597.2,
+          "dist_pct": -1.4,
+          "strength": 3
+        },
+        {
+          "price": 588.07,
+          "dist_pct": -2.9,
           "strength": 1
         },
         {
-          "price": 170.66,
-          "dist_pct": -2.9,
-          "strength": 4
-        },
-        {
-          "price": 166.74,
+          "price": 573.73,
           "dist_pct": -5.2,
           "strength": 1
         },
         {
-          "price": 159.9,
-          "dist_pct": -9.1,
+          "price": 558.68,
+          "dist_pct": -7.7,
           "strength": 2
         }
       ],
       "resistances": [
         {
-          "price": 177.62,
-          "dist_pct": 1.0,
-          "strength": 1
-        },
-        {
-          "price": 180.24,
-          "dist_pct": 2.5,
+          "price": 606.76,
+          "dist_pct": 0.2,
           "strength": 2
         },
         {
-          "price": 184.18,
-          "dist_pct": 4.7,
+          "price": 616.16,
+          "dist_pct": 1.8,
           "strength": 3
         },
         {
-          "price": 187.7,
-          "dist_pct": 6.7,
+          "price": 627.7,
+          "dist_pct": 3.7,
           "strength": 3
+        },
+        {
+          "price": 640.69,
+          "dist_pct": 5.8,
+          "strength": 2
+        }
+      ]
+    },
+    "LRCX": {
+      "price": 172.29,
+      "date": "31/12/2026",
+      "score": 57,
+      "verdict": "SIGNAL CORRECT",
+      "verdict_text": "Conditions acceptables",
+      "trend": "Baisse",
+      "swing_high": 356.3,
+      "swing_low": 170.61,
+      "rsi": 46.8,
+      "rsi_label": "Neutre",
+      "dist_ma50": -16.1,
+      "ma50_label": "Bien en-dessous",
+      "supports": [
+        {
+          "price": 170.58,
+          "dist_pct": -1.0,
+          "strength": 4
+        },
+        {
+          "price": 167.31,
+          "dist_pct": -2.9,
+          "strength": 1
+        },
+        {
+          "price": 165.23,
+          "dist_pct": -4.1,
+          "strength": 1
+        },
+        {
+          "price": 159.52,
+          "dist_pct": -7.4,
+          "strength": 2
+        }
+      ],
+      "resistances": [
+        {
+          "price": 173.1,
+          "dist_pct": 0.5,
+          "strength": 1
+        },
+        {
+          "price": 175.59,
+          "dist_pct": 1.9,
+          "strength": 1
+        },
+        {
+          "price": 179.44,
+          "dist_pct": 4.1,
+          "strength": 2
+        },
+        {
+          "price": 181.38,
+          "dist_pct": 5.3,
+          "strength": 1
         }
       ]
     },
     "LYB": {
-      "price": 46.95,
-      "date": "30/12/2026",
-      "score": 64,
+      "price": 47.43,
+      "date": "31/12/2026",
+      "score": 56,
       "verdict": "SIGNAL CORRECT",
       "verdict_text": "Conditions acceptables",
       "trend": "Baisse",
       "swing_high": 67.97,
       "swing_low": 44.39,
-      "rsi": 28.6,
-      "rsi_label": "Survente",
-      "dist_ma50": -16.9,
+      "rsi": 37.6,
+      "rsi_label": "Bas",
+      "dist_ma50": -15.6,
       "ma50_label": "Bien en-dessous",
       "supports": [
         {
-          "price": 46.29,
-          "dist_pct": -1.4,
+          "price": 46.88,
+          "dist_pct": -1.2,
+          "strength": 2
+        },
+        {
+          "price": 45.99,
+          "dist_pct": -3.0,
           "strength": 1
         },
         {
-          "price": 44.75,
-          "dist_pct": -4.7,
-          "strength": 5
+          "price": 44.88,
+          "dist_pct": -5.4,
+          "strength": 4
         },
         {
-          "price": 43.32,
-          "dist_pct": -7.7,
-          "strength": 1
-        },
-        {
-          "price": 42.25,
-          "dist_pct": -10.0,
+          "price": 42.47,
+          "dist_pct": -10.5,
           "strength": 1
         }
       ],
       "resistances": [
         {
-          "price": 47.25,
+          "price": 47.72,
           "dist_pct": 0.6,
-          "strength": 2
-        },
-        {
-          "price": 47.79,
-          "dist_pct": 1.8,
           "strength": 1
         },
         {
-          "price": 49.08,
-          "dist_pct": 4.5,
-          "strength": 3
+          "price": 48.38,
+          "dist_pct": 2.0,
+          "strength": 1
         },
         {
-          "price": 49.84,
-          "dist_pct": 6.2,
-          "strength": 3
+          "price": 48.9,
+          "dist_pct": 3.1,
+          "strength": 2
+        },
+        {
+          "price": 49.71,
+          "dist_pct": 4.8,
+          "strength": 4
         }
       ]
     },
     "MGM": {
-      "price": 32.15,
-      "date": "30/12/2026",
-      "score": 54,
+      "price": 31.79,
+      "date": "31/12/2026",
+      "score": 59,
       "verdict": "SIGNAL CORRECT",
       "verdict_text": "Conditions acceptables",
       "trend": "Baisse",
-      "swing_high": 48.25,
+      "swing_high": 47.39,
       "swing_low": 26.71,
-      "rsi": 41.2,
+      "rsi": 41.0,
       "rsi_label": "Neutre",
-      "dist_ma50": -0.7,
+      "dist_ma50": -2.0,
       "ma50_label": "En-dessous",
       "supports": [
         {
-          "price": 31.63,
-          "dist_pct": -1.6,
+          "price": 31.53,
+          "dist_pct": -0.8,
           "strength": 3
         },
         {
-          "price": 30.07,
-          "dist_pct": -6.5,
-          "strength": 2
+          "price": 30.6,
+          "dist_pct": -3.7,
+          "strength": 1
+        },
+        {
+          "price": 30.0,
+          "dist_pct": -5.6,
+          "strength": 1
         },
         {
           "price": 29.38,
-          "dist_pct": -8.6,
-          "strength": 1
-        },
-        {
-          "price": 27.27,
-          "dist_pct": -15.2,
-          "strength": 1
-        }
-      ],
-      "resistances": [
-        {
-          "price": 32.29,
-          "dist_pct": 0.4,
-          "strength": 4
-        },
-        {
-          "price": 32.7,
-          "dist_pct": 1.7,
-          "strength": 2
-        },
-        {
-          "price": 33.14,
-          "dist_pct": 3.1,
-          "strength": 3
-        },
-        {
-          "price": 33.59,
-          "dist_pct": 4.5,
-          "strength": 3
-        }
-      ]
-    },
-    "MRVL": {
-      "price": 157.96,
-      "date": "30/12/2026",
-      "score": 49,
-      "verdict": "SIGNAL FAIBLE",
-      "verdict_text": "Peu de catalyseurs pour un rebond",
-      "trend": "Hausse",
-      "swing_high": 301.2,
-      "swing_low": 117.8,
-      "rsi": 52.9,
-      "rsi_label": "Neutre",
-      "dist_ma50": -5.6,
-      "ma50_label": "En-dessous",
-      "supports": [
-        {
-          "price": 155.73,
-          "dist_pct": -1.4,
-          "strength": 1
-        },
-        {
-          "price": 153.61,
-          "dist_pct": -2.8,
-          "strength": 2
-        },
-        {
-          "price": 150.0,
-          "dist_pct": -5.0,
-          "strength": 1
-        },
-        {
-          "price": 146.47,
-          "dist_pct": -7.3,
-          "strength": 2
-        }
-      ],
-      "resistances": [
-        {
-          "price": 157.95,
-          "dist_pct": -0.0,
-          "strength": 5
-        },
-        {
-          "price": 160.2,
-          "dist_pct": 1.4,
-          "strength": 3
-        },
-        {
-          "price": 163.34,
-          "dist_pct": 3.4,
-          "strength": 3
-        },
-        {
-          "price": 166.32,
-          "dist_pct": 5.3,
-          "strength": 3
-        }
-      ]
-    },
-    "NOW": {
-      "price": 81.02,
-      "date": "30/12/2026",
-      "score": 54,
-      "verdict": "SIGNAL CORRECT",
-      "verdict_text": "Conditions acceptables",
-      "trend": "Baisse",
-      "swing_high": 159.5,
-      "swing_low": 74.24,
-      "rsi": 43.5,
-      "rsi_label": "Neutre",
-      "dist_ma50": -18.3,
-      "ma50_label": "Bien en-dessous",
-      "supports": [
-        {
-          "price": 79.9,
-          "dist_pct": -1.4,
-          "strength": 3
-        },
-        {
-          "price": 78.92,
-          "dist_pct": -2.6,
-          "strength": 1
-        },
-        {
-          "price": 75.51,
-          "dist_pct": -6.8,
-          "strength": 2
-        },
-        {
-          "price": 74.24,
-          "dist_pct": -8.4,
-          "strength": 1
-        }
-      ],
-      "resistances": [
-        {
-          "price": 81.12,
-          "dist_pct": 0.1,
-          "strength": 4
-        },
-        {
-          "price": 82.71,
-          "dist_pct": 2.1,
-          "strength": 2
-        },
-        {
-          "price": 83.65,
-          "dist_pct": 3.2,
-          "strength": 2
-        },
-        {
-          "price": 84.98,
-          "dist_pct": 4.9,
-          "strength": 3
-        }
-      ]
-    },
-    "NVDA": {
-      "price": 136.67,
-      "date": "30/12/2026",
-      "score": 54,
-      "verdict": "SIGNAL CORRECT",
-      "verdict_text": "Conditions acceptables",
-      "trend": "Baisse",
-      "swing_high": 242.98,
-      "swing_low": 118.25,
-      "rsi": 53.3,
-      "rsi_label": "Neutre",
-      "dist_ma50": -15.9,
-      "ma50_label": "Bien en-dessous",
-      "supports": [
-        {
-          "price": 135.17,
-          "dist_pct": -1.1,
-          "strength": 3
-        },
-        {
-          "price": 132.22,
-          "dist_pct": -3.3,
-          "strength": 1
-        },
-        {
-          "price": 129.99,
-          "dist_pct": -4.9,
-          "strength": 2
-        },
-        {
-          "price": 124.75,
-          "dist_pct": -8.7,
-          "strength": 3
-        }
-      ],
-      "resistances": [
-        {
-          "price": 137.31,
-          "dist_pct": 0.5,
-          "strength": 2
-        },
-        {
-          "price": 140.16,
-          "dist_pct": 2.6,
-          "strength": 3
-        },
-        {
-          "price": 142.33,
-          "dist_pct": 4.1,
-          "strength": 2
-        },
-        {
-          "price": 145.23,
-          "dist_pct": 6.3,
-          "strength": 3
-        }
-      ]
-    },
-    "ON": {
-      "price": 66.52,
-      "date": "30/12/2026",
-      "score": 51,
-      "verdict": "SIGNAL CORRECT",
-      "verdict_text": "Conditions acceptables",
-      "trend": "Baisse",
-      "swing_high": 95.49,
-      "swing_low": 57.49,
-      "rsi": 53.7,
-      "rsi_label": "Neutre",
-      "dist_ma50": -3.1,
-      "ma50_label": "En-dessous",
-      "supports": [
-        {
-          "price": 65.68,
-          "dist_pct": -1.3,
-          "strength": 2
-        },
-        {
-          "price": 64.48,
-          "dist_pct": -3.1,
-          "strength": 2
-        },
-        {
-          "price": 62.34,
-          "dist_pct": -6.3,
-          "strength": 1
-        },
-        {
-          "price": 61.35,
-          "dist_pct": -7.8,
-          "strength": 2
-        }
-      ],
-      "resistances": [
-        {
-          "price": 66.92,
-          "dist_pct": 0.6,
-          "strength": 4
-        },
-        {
-          "price": 67.75,
-          "dist_pct": 1.8,
-          "strength": 3
-        },
-        {
-          "price": 68.9,
-          "dist_pct": 3.6,
-          "strength": 2
-        },
-        {
-          "price": 70.07,
-          "dist_pct": 5.3,
-          "strength": 2
-        }
-      ]
-    },
-    "PODD": {
-      "price": 138.88,
-      "date": "30/12/2026",
-      "score": 54,
-      "verdict": "SIGNAL CORRECT",
-      "verdict_text": "Conditions acceptables",
-      "trend": "Hausse",
-      "swing_high": 172.92,
-      "swing_low": 126.4,
-      "rsi": 52.0,
-      "rsi_label": "Neutre",
-      "dist_ma50": -2.9,
-      "ma50_label": "En-dessous",
-      "supports": [
-        {
-          "price": 137.67,
-          "dist_pct": -0.9,
-          "strength": 3
-        },
-        {
-          "price": 132.58,
-          "dist_pct": -4.5,
-          "strength": 1
-        },
-        {
-          "price": 130.63,
-          "dist_pct": -5.9,
-          "strength": 4
-        },
-        {
-          "price": 127.03,
-          "dist_pct": -8.5,
-          "strength": 1
-        }
-      ],
-      "resistances": [
-        {
-          "price": 139.7,
-          "dist_pct": 0.6,
-          "strength": 5
-        },
-        {
-          "price": 142.43,
-          "dist_pct": 2.6,
-          "strength": 3
-        },
-        {
-          "price": 145.18,
-          "dist_pct": 4.5,
-          "strength": 3
-        },
-        {
-          "price": 149.86,
-          "dist_pct": 7.9,
-          "strength": 3
-        }
-      ]
-    },
-    "SMCI": {
-      "price": 26.07,
-      "date": "30/12/2026",
-      "score": 49,
-      "verdict": "SIGNAL FAIBLE",
-      "verdict_text": "Peu de catalyseurs pour un rebond",
-      "trend": "Hausse",
-      "swing_high": 45.77,
-      "swing_low": 20.76,
-      "rsi": 59.2,
-      "rsi_label": "Neutre",
-      "dist_ma50": -3.4,
-      "ma50_label": "En-dessous",
-      "supports": [
-        {
-          "price": 25.7,
-          "dist_pct": -1.4,
-          "strength": 1
-        },
-        {
-          "price": 25.44,
-          "dist_pct": -2.4,
-          "strength": 3
-        },
-        {
-          "price": 25.0,
-          "dist_pct": -4.1,
-          "strength": 1
-        },
-        {
-          "price": 24.64,
-          "dist_pct": -5.5,
-          "strength": 2
-        }
-      ],
-      "resistances": [
-        {
-          "price": 26.19,
-          "dist_pct": 0.5,
-          "strength": 2
-        },
-        {
-          "price": 26.58,
-          "dist_pct": 2.0,
-          "strength": 2
-        },
-        {
-          "price": 27.0,
-          "dist_pct": 3.6,
-          "strength": 2
-        },
-        {
-          "price": 27.38,
-          "dist_pct": 5.0,
-          "strength": 1
-        }
-      ]
-    },
-    "SNDK": {
-      "price": 85.55,
-      "date": "30/12/2026",
-      "score": 57,
-      "verdict": "SIGNAL CORRECT",
-      "verdict_text": "Conditions acceptables",
-      "trend": "Baisse",
-      "swing_high": 238.68,
-      "swing_low": 67.02,
-      "rsi": 40.3,
-      "rsi_label": "Neutre",
-      "dist_ma50": -21.1,
-      "ma50_label": "Bien en-dessous",
-      "supports": [
-        {
-          "price": 83.68,
-          "dist_pct": -2.2,
-          "strength": 2
-        },
-        {
-          "price": 82.13,
-          "dist_pct": -4.0,
-          "strength": 2
-        },
-        {
-          "price": 79.66,
-          "dist_pct": -6.9,
-          "strength": 3
-        },
-        {
-          "price": 75.89,
-          "dist_pct": -11.3,
-          "strength": 1
-        }
-      ],
-      "resistances": [
-        {
-          "price": 86.58,
-          "dist_pct": 1.2,
-          "strength": 2
-        },
-        {
-          "price": 88.42,
-          "dist_pct": 3.4,
-          "strength": 1
-        },
-        {
-          "price": 90.13,
-          "dist_pct": 5.4,
-          "strength": 5
-        },
-        {
-          "price": 91.33,
-          "dist_pct": 6.8,
-          "strength": 2
-        }
-      ]
-    },
-    "TER": {
-      "price": 217.18,
-      "date": "30/12/2026",
-      "score": 49,
-      "verdict": "SIGNAL FAIBLE",
-      "verdict_text": "Peu de catalyseurs pour un rebond",
-      "trend": "Baisse",
-      "swing_high": 451.57,
-      "swing_low": 190.91,
-      "rsi": 45.8,
-      "rsi_label": "Neutre",
-      "dist_ma50": -12.4,
-      "ma50_label": "Bien en-dessous",
-      "supports": [
-        {
-          "price": 213.83,
-          "dist_pct": -1.5,
-          "strength": 1
-        },
-        {
-          "price": 210.37,
-          "dist_pct": -3.1,
-          "strength": 2
-        },
-        {
-          "price": 204.56,
-          "dist_pct": -5.8,
-          "strength": 2
-        },
-        {
-          "price": 201.91,
-          "dist_pct": -7.0,
-          "strength": 1
-        }
-      ],
-      "resistances": [
-        {
-          "price": 218.8,
-          "dist_pct": 0.7,
-          "strength": 2
-        },
-        {
-          "price": 221.62,
-          "dist_pct": 2.0,
-          "strength": 1
-        },
-        {
-          "price": 225.53,
-          "dist_pct": 3.8,
-          "strength": 2
-        },
-        {
-          "price": 230.22,
-          "dist_pct": 6.0,
-          "strength": 4
-        }
-      ]
-    },
-    "TWLO": {
-      "price": 177.04,
-      "date": "30/12/2026",
-      "score": 49,
-      "verdict": "SIGNAL FAIBLE",
-      "verdict_text": "Peu de catalyseurs pour un rebond",
-      "trend": "Baisse",
-      "swing_high": 308.4,
-      "swing_low": 164.47,
-      "rsi": 46.7,
-      "rsi_label": "Neutre",
-      "dist_ma50": -11.2,
-      "ma50_label": "Bien en-dessous",
-      "supports": [
-        {
-          "price": 173.98,
-          "dist_pct": -1.7,
-          "strength": 1
-        },
-        {
-          "price": 170.45,
-          "dist_pct": -3.7,
-          "strength": 3
-        },
-        {
-          "price": 168.25,
-          "dist_pct": -5.0,
-          "strength": 1
-        },
-        {
-          "price": 164.98,
-          "dist_pct": -6.8,
-          "strength": 2
-        }
-      ],
-      "resistances": [
-        {
-          "price": 179.02,
-          "dist_pct": 1.1,
-          "strength": 5
-        },
-        {
-          "price": 181.55,
-          "dist_pct": 2.5,
-          "strength": 1
-        },
-        {
-          "price": 183.67,
-          "dist_pct": 3.7,
-          "strength": 1
-        },
-        {
-          "price": 186.06,
-          "dist_pct": 5.1,
-          "strength": 1
-        }
-      ]
-    },
-    "WSM": {
-      "price": 173.22,
-      "date": "30/12/2026",
-      "score": 90,
-      "verdict": "SIGNAL FORT",
-      "verdict_text": "Conditions ideales pour un rebond",
-      "trend": "Baisse",
-      "swing_high": 274.45,
-      "swing_low": 172.11,
-      "rsi": 27.4,
-      "rsi_label": "Survente",
-      "dist_ma50": -21.0,
-      "ma50_label": "Bien en-dessous",
-      "supports": [
-        {
-          "price": 172.92,
-          "dist_pct": -0.2,
-          "strength": 3
-        },
-        {
-          "price": 169.79,
-          "dist_pct": -2.0,
-          "strength": 3
-        },
-        {
-          "price": 164.4,
-          "dist_pct": -5.1,
-          "strength": 2
-        },
-        {
-          "price": 160.0,
           "dist_pct": -7.6,
           "strength": 1
         }
       ],
       "resistances": [
         {
-          "price": 175.1,
-          "dist_pct": 1.1,
-          "strength": 2
-        },
-        {
-          "price": 179.0,
-          "dist_pct": 3.3,
-          "strength": 2
-        },
-        {
-          "price": 181.83,
-          "dist_pct": 5.0,
+          "price": 32.03,
+          "dist_pct": 0.8,
           "strength": 3
         },
         {
-          "price": 187.13,
-          "dist_pct": 8.0,
+          "price": 32.52,
+          "dist_pct": 2.3,
+          "strength": 3
+        },
+        {
+          "price": 32.98,
+          "dist_pct": 3.7,
+          "strength": 2
+        },
+        {
+          "price": 33.51,
+          "dist_pct": 5.4,
           "strength": 2
         }
       ]
     },
-    "ZTS": {
-      "price": 82.85,
-      "date": "30/12/2026",
-      "score": 57,
+    "MRVL": {
+      "price": 155.54,
+      "date": "31/12/2026",
+      "score": 51,
       "verdict": "SIGNAL CORRECT",
       "verdict_text": "Conditions acceptables",
-      "trend": "Hausse",
-      "swing_high": 89.29,
-      "swing_low": 68.31,
-      "rsi": 48.4,
+      "trend": "Baisse",
+      "swing_high": 301.2,
+      "swing_low": 117.8,
+      "rsi": 58.1,
       "rsi_label": "Neutre",
-      "dist_ma50": 1.7,
-      "ma50_label": "Au-dessus",
+      "dist_ma50": -6.0,
+      "ma50_label": "En-dessous",
       "supports": [
         {
-          "price": 81.55,
-          "dist_pct": -1.6,
-          "strength": 6
+          "price": 153.51,
+          "dist_pct": -1.3,
+          "strength": 2
         },
         {
-          "price": 80.0,
+          "price": 150.52,
+          "dist_pct": -3.2,
+          "strength": 2
+        },
+        {
+          "price": 146.78,
+          "dist_pct": -5.6,
+          "strength": 1
+        },
+        {
+          "price": 143.96,
+          "dist_pct": -7.4,
+          "strength": 1
+        }
+      ],
+      "resistances": [
+        {
+          "price": 155.87,
+          "dist_pct": 0.2,
+          "strength": 1
+        },
+        {
+          "price": 158.14,
+          "dist_pct": 1.7,
+          "strength": 5
+        },
+        {
+          "price": 160.35,
+          "dist_pct": 3.1,
+          "strength": 2
+        },
+        {
+          "price": 163.08,
+          "dist_pct": 4.8,
+          "strength": 3
+        }
+      ]
+    },
+    "NOW": {
+      "price": 81.63,
+      "date": "31/12/2026",
+      "score": 60,
+      "verdict": "SIGNAL CORRECT",
+      "verdict_text": "Conditions acceptables",
+      "trend": "Baisse",
+      "swing_high": 159.5,
+      "swing_low": 74.24,
+      "rsi": 54.3,
+      "rsi_label": "Neutre",
+      "dist_ma50": -16.6,
+      "ma50_label": "Bien en-dessous",
+      "supports": [
+        {
+          "price": 81.36,
+          "dist_pct": -0.3,
+          "strength": 1
+        },
+        {
+          "price": 80.32,
+          "dist_pct": -1.6,
+          "strength": 5
+        },
+        {
+          "price": 78.88,
           "dist_pct": -3.4,
           "strength": 1
         },
         {
-          "price": 79.13,
-          "dist_pct": -4.5,
-          "strength": 3
-        },
-        {
-          "price": 77.71,
-          "dist_pct": -6.2,
+          "price": 75.48,
+          "dist_pct": -7.5,
           "strength": 2
         }
       ],
       "resistances": [
         {
-          "price": 83.71,
-          "dist_pct": 1.0,
+          "price": 82.97,
+          "dist_pct": 1.6,
           "strength": 3
         },
         {
-          "price": 84.96,
-          "dist_pct": 2.5,
+          "price": 84.58,
+          "dist_pct": 3.6,
           "strength": 2
         },
         {
-          "price": 86.26,
-          "dist_pct": 4.1,
+          "price": 85.44,
+          "dist_pct": 4.7,
+          "strength": 1
+        },
+        {
+          "price": 86.99,
+          "dist_pct": 6.6,
+          "strength": 1
+        }
+      ]
+    },
+    "NVDA": {
+      "price": 134.85,
+      "date": "31/12/2026",
+      "score": 49,
+      "verdict": "SIGNAL FAIBLE",
+      "verdict_text": "Peu de catalyseurs pour un rebond",
+      "trend": "Baisse",
+      "swing_high": 242.98,
+      "swing_low": 118.25,
+      "rsi": 58.8,
+      "rsi_label": "Neutre",
+      "dist_ma50": -16.1,
+      "ma50_label": "Bien en-dessous",
+      "supports": [
+        {
+          "price": 133.02,
+          "dist_pct": -1.4,
+          "strength": 1
+        },
+        {
+          "price": 129.99,
+          "dist_pct": -3.6,
+          "strength": 2
+        },
+        {
+          "price": 128.45,
+          "dist_pct": -4.7,
+          "strength": 1
+        },
+        {
+          "price": 124.75,
+          "dist_pct": -7.5,
+          "strength": 2
+        }
+      ],
+      "resistances": [
+        {
+          "price": 134.83,
+          "dist_pct": -0.0,
+          "strength": 3
+        },
+        {
+          "price": 137.13,
+          "dist_pct": 1.7,
+          "strength": 2
+        },
+        {
+          "price": 139.78,
+          "dist_pct": 3.7,
+          "strength": 3
+        },
+        {
+          "price": 141.95,
+          "dist_pct": 5.3,
+          "strength": 1
+        }
+      ]
+    },
+    "ON": {
+      "price": 65.46,
+      "date": "31/12/2026",
+      "score": 51,
+      "verdict": "SIGNAL CORRECT",
+      "verdict_text": "Conditions acceptables",
+      "trend": "Baisse",
+      "swing_high": 95.49,
+      "swing_low": 57.49,
+      "rsi": 57.4,
+      "rsi_label": "Neutre",
+      "dist_ma50": -4.3,
+      "ma50_label": "En-dessous",
+      "supports": [
+        {
+          "price": 64.35,
+          "dist_pct": -1.7,
+          "strength": 2
+        },
+        {
+          "price": 63.23,
+          "dist_pct": -3.4,
+          "strength": 1
+        },
+        {
+          "price": 62.52,
+          "dist_pct": -4.5,
+          "strength": 2
+        },
+        {
+          "price": 60.25,
+          "dist_pct": -8.0,
+          "strength": 4
+        }
+      ],
+      "resistances": [
+        {
+          "price": 65.71,
+          "dist_pct": 0.4,
+          "strength": 3
+        },
+        {
+          "price": 66.74,
+          "dist_pct": 2.0,
+          "strength": 4
+        },
+        {
+          "price": 67.72,
+          "dist_pct": 3.5,
+          "strength": 2
+        },
+        {
+          "price": 68.63,
+          "dist_pct": 4.8,
+          "strength": 2
+        }
+      ]
+    },
+    "PODD": {
+      "price": 139.16,
+      "date": "31/12/2026",
+      "score": 49,
+      "verdict": "SIGNAL FAIBLE",
+      "verdict_text": "Peu de catalyseurs pour un rebond",
+      "trend": "Hausse",
+      "swing_high": 172.92,
+      "swing_low": 126.4,
+      "rsi": 56.9,
+      "rsi_label": "Neutre",
+      "dist_ma50": -2.7,
+      "ma50_label": "En-dessous",
+      "supports": [
+        {
+          "price": 136.86,
+          "dist_pct": -1.7,
+          "strength": 1
+        },
+        {
+          "price": 134.57,
+          "dist_pct": -3.3,
+          "strength": 1
+        },
+        {
+          "price": 130.73,
+          "dist_pct": -6.1,
+          "strength": 4
+        },
+        {
+          "price": 128.43,
+          "dist_pct": -7.7,
+          "strength": 1
+        }
+      ],
+      "resistances": [
+        {
+          "price": 139.13,
+          "dist_pct": -0.0,
+          "strength": 6
+        },
+        {
+          "price": 142.0,
+          "dist_pct": 2.0,
+          "strength": 3
+        },
+        {
+          "price": 145.03,
+          "dist_pct": 4.2,
+          "strength": 4
+        },
+        {
+          "price": 149.86,
+          "dist_pct": 7.7,
+          "strength": 3
+        }
+      ]
+    },
+    "SMCI": {
+      "price": 25.65,
+      "date": "31/12/2026",
+      "score": 65,
+      "verdict": "BON SIGNAL",
+      "verdict_text": "Bonne configuration pour un rebond",
+      "trend": "Baisse",
+      "swing_high": 45.77,
+      "swing_low": 20.76,
+      "rsi": 65.1,
+      "rsi_label": "Haut",
+      "dist_ma50": -4.4,
+      "ma50_label": "En-dessous",
+      "supports": [
+        {
+          "price": 25.57,
+          "dist_pct": -0.3,
+          "strength": 3
+        },
+        {
+          "price": 25.12,
+          "dist_pct": -2.1,
+          "strength": 2
+        },
+        {
+          "price": 24.7,
+          "dist_pct": -3.7,
+          "strength": 3
+        },
+        {
+          "price": 23.79,
+          "dist_pct": -7.3,
+          "strength": 1
+        }
+      ],
+      "resistances": [
+        {
+          "price": 26.16,
+          "dist_pct": 2.0,
+          "strength": 2
+        },
+        {
+          "price": 26.68,
+          "dist_pct": 4.0,
+          "strength": 3
+        },
+        {
+          "price": 27.0,
+          "dist_pct": 5.3,
+          "strength": 1
+        },
+        {
+          "price": 27.83,
+          "dist_pct": 8.5,
+          "strength": 2
+        }
+      ]
+    },
+    "SNDK": {
+      "price": 83.77,
+      "date": "31/12/2026",
+      "score": 67,
+      "verdict": "BON SIGNAL",
+      "verdict_text": "Bonne configuration pour un rebond",
+      "trend": "Baisse",
+      "swing_high": 238.68,
+      "swing_low": 67.02,
+      "rsi": 47.6,
+      "rsi_label": "Neutre",
+      "dist_ma50": -21.5,
+      "ma50_label": "Bien en-dessous",
+      "supports": [
+        {
+          "price": 83.5,
+          "dist_pct": -0.3,
+          "strength": 1
+        },
+        {
+          "price": 82.18,
+          "dist_pct": -1.9,
+          "strength": 2
+        },
+        {
+          "price": 80.36,
+          "dist_pct": -4.1,
+          "strength": 2
+        },
+        {
+          "price": 78.82,
+          "dist_pct": -5.9,
+          "strength": 1
+        }
+      ],
+      "resistances": [
+        {
+          "price": 84.41,
+          "dist_pct": 0.8,
+          "strength": 1
+        },
+        {
+          "price": 86.19,
+          "dist_pct": 2.9,
+          "strength": 2
+        },
+        {
+          "price": 88.23,
+          "dist_pct": 5.3,
+          "strength": 2
+        },
+        {
+          "price": 90.06,
+          "dist_pct": 7.5,
+          "strength": 5
+        }
+      ]
+    },
+    "TER": {
+      "price": 215.25,
+      "date": "31/12/2026",
+      "score": 51,
+      "verdict": "SIGNAL CORRECT",
+      "verdict_text": "Conditions acceptables",
+      "trend": "Baisse",
+      "swing_high": 451.57,
+      "swing_low": 190.91,
+      "rsi": 51.6,
+      "rsi_label": "Neutre",
+      "dist_ma50": -12.3,
+      "ma50_label": "Bien en-dessous",
+      "supports": [
+        {
+          "price": 210.88,
+          "dist_pct": -2.0,
+          "strength": 2
+        },
+        {
+          "price": 207.78,
+          "dist_pct": -3.5,
+          "strength": 1
+        },
+        {
+          "price": 203.8,
+          "dist_pct": -5.3,
+          "strength": 2
+        },
+        {
+          "price": 200.0,
+          "dist_pct": -7.1,
+          "strength": 1
+        }
+      ],
+      "resistances": [
+        {
+          "price": 215.63,
+          "dist_pct": 0.2,
+          "strength": 1
+        },
+        {
+          "price": 218.97,
+          "dist_pct": 1.7,
+          "strength": 2
+        },
+        {
+          "price": 224.24,
+          "dist_pct": 4.2,
+          "strength": 2
+        },
+        {
+          "price": 228.74,
+          "dist_pct": 6.3,
+          "strength": 4
+        }
+      ]
+    },
+    "TWLO": {
+      "price": 174.38,
+      "date": "31/12/2026",
+      "score": 49,
+      "verdict": "SIGNAL FAIBLE",
+      "verdict_text": "Peu de catalyseurs pour un rebond",
+      "trend": "Baisse",
+      "swing_high": 308.4,
+      "swing_low": 164.47,
+      "rsi": 55.2,
+      "rsi_label": "Neutre",
+      "dist_ma50": -11.8,
+      "ma50_label": "Bien en-dessous",
+      "supports": [
+        {
+          "price": 171.76,
+          "dist_pct": -1.5,
+          "strength": 1
+        },
+        {
+          "price": 169.45,
+          "dist_pct": -2.8,
+          "strength": 4
+        },
+        {
+          "price": 164.6,
+          "dist_pct": -5.6,
+          "strength": 3
+        },
+        {
+          "price": 160.49,
+          "dist_pct": -8.0,
+          "strength": 2
+        }
+      ],
+      "resistances": [
+        {
+          "price": 174.66,
+          "dist_pct": 0.2,
+          "strength": 1
+        },
+        {
+          "price": 177.08,
+          "dist_pct": 1.5,
+          "strength": 3
+        },
+        {
+          "price": 179.84,
+          "dist_pct": 3.1,
+          "strength": 4
+        },
+        {
+          "price": 183.25,
+          "dist_pct": 5.1,
+          "strength": 2
+        }
+      ]
+    },
+    "WSM": {
+      "price": 169.42,
+      "date": "31/12/2026",
+      "score": 76,
+      "verdict": "BON SIGNAL",
+      "verdict_text": "Bonne configuration pour un rebond",
+      "trend": "Baisse",
+      "swing_high": 274.45,
+      "swing_low": 168.53,
+      "rsi": 29.4,
+      "rsi_label": "Survente",
+      "dist_ma50": -22.2,
+      "ma50_label": "Bien en-dessous",
+      "supports": [
+        {
+          "price": 167.38,
+          "dist_pct": -1.2,
+          "strength": 2
+        },
+        {
+          "price": 164.46,
+          "dist_pct": -2.9,
+          "strength": 1
+        },
+        {
+          "price": 160.49,
+          "dist_pct": -5.3,
+          "strength": 2
+        },
+        {
+          "price": 150.0,
+          "dist_pct": -11.5,
+          "strength": 1
+        }
+      ],
+      "resistances": [
+        {
+          "price": 169.84,
+          "dist_pct": 0.2,
+          "strength": 3
+        },
+        {
+          "price": 172.88,
+          "dist_pct": 2.0,
+          "strength": 2
+        },
+        {
+          "price": 175.09,
+          "dist_pct": 3.3,
+          "strength": 2
+        },
+        {
+          "price": 180.81,
+          "dist_pct": 6.7,
+          "strength": 4
+        }
+      ]
+    },
+    "ZTS": {
+      "price": 82.14,
+      "date": "31/12/2026",
+      "score": 62,
+      "verdict": "SIGNAL CORRECT",
+      "verdict_text": "Conditions acceptables",
+      "trend": "Hausse",
+      "swing_high": 89.29,
+      "swing_low": 68.31,
+      "rsi": 51.0,
+      "rsi_label": "Neutre",
+      "dist_ma50": 0.8,
+      "ma50_label": "Au-dessus",
+      "supports": [
+        {
+          "price": 81.51,
+          "dist_pct": -0.8,
+          "strength": 6
+        },
+        {
+          "price": 80.0,
+          "dist_pct": -2.6,
+          "strength": 1
+        },
+        {
+          "price": 79.02,
+          "dist_pct": -3.8,
+          "strength": 3
+        },
+        {
+          "price": 77.75,
+          "dist_pct": -5.3,
+          "strength": 2
+        }
+      ],
+      "resistances": [
+        {
+          "price": 83.23,
+          "dist_pct": 1.3,
+          "strength": 2
+        },
+        {
+          "price": 84.35,
+          "dist_pct": 2.7,
+          "strength": 1
+        },
+        {
+          "price": 85.98,
+          "dist_pct": 4.7,
           "strength": 3
         },
         {
           "price": 89.54,
-          "dist_pct": 8.1,
+          "dist_pct": 9.0,
           "strength": 4
         }
       ]
